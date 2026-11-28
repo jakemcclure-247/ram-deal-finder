@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-11-28T13:13:30.045Z",
+ "generatedAt": "2026-11-28T21:48:16.662Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1382,
-  "memoryListingsSampled": 1469,
+  "listingsScanned": 1381,
+  "memoryListingsSampled": 1472,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.25,
+   "pricePerGb": 1.33,
    "medianPerGb": 1.63,
-   "sampleSize": 154
+   "sampleSize": 153
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.25,
-   "medianPerGb": 1.44,
+   "pricePerGb": 1.22,
+   "medianPerGb": 1.37,
    "sampleSize": 151
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.66,
-   "medianPerGb": 0.91,
-   "sampleSize": 174
+   "pricePerGb": 0.65,
+   "medianPerGb": 0.89,
+   "sampleSize": 177
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.7,
-   "medianPerGb": 3.0,
-   "sampleSize": 169
+   "pricePerGb": 2.69,
+   "medianPerGb": 2.9,
+   "sampleSize": 176
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.12,
-   "medianPerGb": 3.62,
-   "sampleSize": 159
+   "medianPerGb": 3.73,
+   "sampleSize": 163
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.72,
-   "medianPerGb": 3.27,
-   "sampleSize": 175
+   "pricePerGb": 2.75,
+   "medianPerGb": 3.16,
+   "sampleSize": 173
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 9.3,
-   "medianPerGb": 10.42,
-   "sampleSize": 159
+   "pricePerGb": 9.29,
+   "medianPerGb": 10.31,
+   "sampleSize": 158
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.42,
-   "medianPerGb": 12.37,
-   "sampleSize": 39
+   "pricePerGb": 10.23,
+   "medianPerGb": 12.32,
+   "sampleSize": 35
   },
   {
    "generation": "DDR5",
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 540.67,
-   "estMargin": 40.67,
+   "estRamValue": 532.48,
+   "estMargin": 32.48,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 540.67,
-   "estTotalMargin": 40.67,
+   "estTotalValue": 532.48,
+   "estTotalMargin": 32.48,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 32,
-   "estMargin": 10.64,
+   "estRamValue": 34.05,
+   "estMargin": 12.69,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,40 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 32,
-   "estTotalMargin": 10.64,
+   "estTotalValue": 34.05,
+   "estTotalMargin": 12.69,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
+  },
+  {
+   "id": "v1|800675916851|0",
+   "title": "Toshiba Equium M70-337 32GB RAM No Hard Drive - XP Era",
+   "url": "https://www.ebay.co.uk/itm/800675916851",
+   "image": "https://i.ebayimg.com/images/g/q7UAAeSwEu1qq-9F/s-l225.jpg",
+   "category": "laptop",
+   "condition": "For parts or not working",
+   "location": "LA1***",
+   "listedAt": "2026-09-17T13:47:56.000Z",
+   "price": 22,
+   "shipping": 0,
+   "totalCost": 22,
+   "ramGb": 32,
+   "ramGeneration": null,
+   "ramForm": "SODIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 34.05,
+   "estMargin": 12.05,
+   "warnings": [
+    "ram-type-unknown",
+    "ram-price-approximate",
+    "untested-or-faulty"
+   ],
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 34.05,
+   "estTotalMargin": 12.05,
+   "firstSeenAt": "2026-11-15T01:59:23.112Z",
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
   },
   {
    "id": "v1|168811632088|0",
@@ -162,44 +192,14 @@
      "kind": "cpu",
      "label": "12 x i5-6500",
      "count": 12,
-     "estValue": 96
+     "estValue": 95.9
     }
    ],
-   "estPartsValue": 96,
-   "estTotalValue": 335.62,
-   "estTotalMargin": 106.12,
+   "estPartsValue": 95.9,
+   "estTotalValue": 335.52,
+   "estTotalMargin": 106.02,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
-  },
-  {
-   "id": "v1|800675916851|0",
-   "title": "Toshiba Equium M70-337 32GB RAM No Hard Drive - XP Era",
-   "url": "https://www.ebay.co.uk/itm/800675916851",
-   "image": "https://i.ebayimg.com/images/g/q7UAAeSwEu1qq-9F/s-l225.jpg",
-   "category": "laptop",
-   "condition": "For parts or not working",
-   "location": "LA1***",
-   "listedAt": "2026-09-17T13:47:56.000Z",
-   "price": 22,
-   "shipping": 0,
-   "totalCost": 22,
-   "ramGb": 32,
-   "ramGeneration": null,
-   "ramForm": "SODIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 32,
-   "estMargin": 10,
-   "warnings": [
-    "ram-type-unknown",
-    "ram-price-approximate",
-    "untested-or-faulty"
-   ],
-   "parts": [],
-   "estPartsValue": 0,
-   "estTotalValue": 32,
-   "estTotalMargin": 10,
-   "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
   }
  ],
  "partPrices": {
@@ -208,25 +208,25 @@
     "kind": "nvme",
     "pricePerGb": 0.0879,
     "medianPerGb": 0.0989,
-    "sampleSize": 125
+    "sampleSize": 119
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.072,
+    "pricePerGb": 0.0734,
     "medianPerGb": 0.0833,
-    "sampleSize": 136
+    "sampleSize": 135
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0175,
+    "pricePerGb": 0.0173,
     "medianPerGb": 0.0216,
-    "sampleSize": 230
+    "sampleSize": 237
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
     "medianPerGb": 0.0125,
-    "sampleSize": 122
+    "sampleSize": 128
    }
   ],
   "models": [
@@ -290,9 +290,9 @@
     "kind": "cpu",
     "model": "I3-8100",
     "label": "i3-8100",
-    "price": 8.65,
+    "price": 8.32,
     "median": 10.8,
-    "sampleSize": 62
+    "sampleSize": 63
    },
    {
     "kind": "cpu",
@@ -306,7 +306,7 @@
     "kind": "cpu",
     "model": "I5-6500",
     "label": "i5-6500",
-    "price": 10.0,
+    "price": 9.99,
     "median": 15.0,
     "sampleSize": 101
    }
@@ -329,8 +329,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 139.26,
-   "estMargin": -5.74,
+   "estRamValue": 140.8,
+   "estMargin": -4.2,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -343,10 +343,10 @@
     }
    ],
    "estPartsValue": 15.6,
-   "estTotalValue": 154.86,
-   "estTotalMargin": 9.86,
+   "estTotalValue": 156.4,
+   "estTotalMargin": 11.4,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -364,8 +364,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 32,
-   "estMargin": -15.5,
+   "estRamValue": 31.23,
+   "estMargin": -16.27,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -375,7 +375,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14
+     "estValue": 13.84
     },
     {
      "kind": "cpu",
@@ -384,11 +384,11 @@
      "estValue": 7.98
     }
    ],
-   "estPartsValue": 21.98,
-   "estTotalValue": 53.98,
-   "estTotalMargin": 6.48,
+   "estPartsValue": 21.82,
+   "estTotalValue": 53.05,
+   "estTotalMargin": 5.55,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T13:13:30.045Z"
+   "lastSeenAt": "2026-11-28T21:48:16.662Z"
   }
  ]
 }
