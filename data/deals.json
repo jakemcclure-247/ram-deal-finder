@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-11-28T21:48:16.662Z",
+ "generatedAt": "2026-11-29T03:06:10.468Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1381,
-  "memoryListingsSampled": 1472,
+  "listingsScanned": 1435,
+  "memoryListingsSampled": 1473,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.33,
+   "pricePerGb": 1.29,
    "medianPerGb": 1.63,
-   "sampleSize": 153
+   "sampleSize": 155
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.22,
    "medianPerGb": 1.37,
-   "sampleSize": 151
+   "sampleSize": 149
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.65,
+   "pricePerGb": 0.64,
    "medianPerGb": 0.89,
-   "sampleSize": 177
+   "sampleSize": 175
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
    "pricePerGb": 2.69,
-   "medianPerGb": 2.9,
-   "sampleSize": 176
+   "medianPerGb": 2.88,
+   "sampleSize": 177
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.12,
+   "pricePerGb": 3.29,
    "medianPerGb": 3.73,
-   "sampleSize": 163
+   "sampleSize": 162
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.75,
-   "medianPerGb": 3.16,
-   "sampleSize": 173
+   "pricePerGb": 2.77,
+   "medianPerGb": 3.23,
+   "sampleSize": 176
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 9.29,
-   "medianPerGb": 10.31,
-   "sampleSize": 158
+   "pricePerGb": 9.3,
+   "medianPerGb": 10.44,
+   "sampleSize": 159
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.23,
-   "medianPerGb": 12.32,
-   "sampleSize": 35
+   "pricePerGb": 10.43,
+   "medianPerGb": 12.34,
+   "sampleSize": 36
   },
   {
    "generation": "DDR5",
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 532.48,
-   "estMargin": 32.48,
+   "estRamValue": 524.29,
+   "estMargin": 24.29,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,70 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 532.48,
-   "estTotalMargin": 32.48,
+   "estTotalValue": 524.29,
+   "estTotalMargin": 24.29,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
-  },
-  {
-   "id": "v1|307298112518|0",
-   "title": "Dell Inspiron 13.3in AMD Athlon 64 32GB RAM Black Laptop + Adapter Parts",
-   "url": "https://www.ebay.co.uk/itm/307298112518",
-   "image": "https://i.ebayimg.com/images/g/L1sAAeSwv0lrBMuQ/s-l225.jpg",
-   "category": "laptop",
-   "condition": "For parts or not working",
-   "location": "SR2***",
-   "listedAt": "2026-11-23T23:28:27.000Z",
-   "price": 16.15,
-   "shipping": 5.21,
-   "totalCost": 21.36,
-   "ramGb": 32,
-   "ramGeneration": null,
-   "ramForm": "SODIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 34.05,
-   "estMargin": 12.69,
-   "warnings": [
-    "ram-type-unknown",
-    "ram-price-approximate",
-    "untested-or-faulty"
-   ],
-   "parts": [],
-   "estPartsValue": 0,
-   "estTotalValue": 34.05,
-   "estTotalMargin": 12.69,
-   "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
-  },
-  {
-   "id": "v1|800675916851|0",
-   "title": "Toshiba Equium M70-337 32GB RAM No Hard Drive - XP Era",
-   "url": "https://www.ebay.co.uk/itm/800675916851",
-   "image": "https://i.ebayimg.com/images/g/q7UAAeSwEu1qq-9F/s-l225.jpg",
-   "category": "laptop",
-   "condition": "For parts or not working",
-   "location": "LA1***",
-   "listedAt": "2026-09-17T13:47:56.000Z",
-   "price": 22,
-   "shipping": 0,
-   "totalCost": 22,
-   "ramGb": 32,
-   "ramGeneration": null,
-   "ramForm": "SODIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 34.05,
-   "estMargin": 12.05,
-   "warnings": [
-    "ram-type-unknown",
-    "ram-price-approximate",
-    "untested-or-faulty"
-   ],
-   "parts": [],
-   "estPartsValue": 0,
-   "estTotalValue": 34.05,
-   "estTotalMargin": 12.05,
-   "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
   },
   {
    "id": "v1|168811632088|0",
@@ -180,8 +120,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "DIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 239.62,
-   "estMargin": 10.12,
+   "estRamValue": 252.67,
+   "estMargin": 23.17,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -196,56 +136,100 @@
     }
    ],
    "estPartsValue": 95.9,
-   "estTotalValue": 335.52,
-   "estTotalMargin": 106.02,
+   "estTotalValue": 348.57,
+   "estTotalMargin": 119.07,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
+  },
+  {
+   "id": "v1|307298112518|0",
+   "title": "Dell Inspiron 13.3in AMD Athlon 64 32GB RAM Black Laptop + Adapter Parts",
+   "url": "https://www.ebay.co.uk/itm/307298112518",
+   "image": "https://i.ebayimg.com/images/g/L1sAAeSwv0lrBMuQ/s-l225.jpg",
+   "category": "laptop",
+   "condition": "For parts or not working",
+   "location": "SR2***",
+   "listedAt": "2026-11-23T23:28:27.000Z",
+   "price": 16.15,
+   "shipping": 5.21,
+   "totalCost": 21.36,
+   "ramGb": 32,
+   "ramGeneration": null,
+   "ramForm": "SODIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 33.02,
+   "estMargin": 11.66,
+   "warnings": [
+    "ram-type-unknown",
+    "ram-price-approximate",
+    "untested-or-faulty"
+   ],
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 33.02,
+   "estTotalMargin": 11.66,
+   "firstSeenAt": "2026-11-24T02:57:23.161Z",
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
+  },
+  {
+   "id": "v1|800675916851|0",
+   "title": "Toshiba Equium M70-337 32GB RAM No Hard Drive - XP Era",
+   "url": "https://www.ebay.co.uk/itm/800675916851",
+   "image": "https://i.ebayimg.com/images/g/q7UAAeSwEu1qq-9F/s-l225.jpg",
+   "category": "laptop",
+   "condition": "For parts or not working",
+   "location": "LA1***",
+   "listedAt": "2026-09-17T13:47:56.000Z",
+   "price": 22,
+   "shipping": 0,
+   "totalCost": 22,
+   "ramGb": 32,
+   "ramGeneration": null,
+   "ramForm": "SODIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 33.02,
+   "estMargin": 11.02,
+   "warnings": [
+    "ram-type-unknown",
+    "ram-price-approximate",
+    "untested-or-faulty"
+   ],
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 33.02,
+   "estTotalMargin": 11.02,
+   "firstSeenAt": "2026-11-15T01:59:23.112Z",
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0879,
-    "medianPerGb": 0.0989,
-    "sampleSize": 119
+    "pricePerGb": 0.0877,
+    "medianPerGb": 0.0979,
+    "sampleSize": 121
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0734,
-    "medianPerGb": 0.0833,
+    "pricePerGb": 0.0733,
+    "medianPerGb": 0.0829,
     "sampleSize": 135
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.0173,
     "medianPerGb": 0.0216,
-    "sampleSize": 237
+    "sampleSize": 235
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
     "medianPerGb": 0.0125,
-    "sampleSize": 128
+    "sampleSize": 129
    }
   ],
   "models": [
-   {
-    "kind": "cpu",
-    "model": "E5-2407",
-    "label": "Xeon E5-2407",
-    "price": 6.52,
-    "median": 15.97,
-    "sampleSize": 9
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2430 V2",
-    "label": "Xeon E5-2430 v2",
-    "price": 17.48,
-    "median": 21.93,
-    "sampleSize": 10
-   },
    {
     "kind": "cpu",
     "model": "E5-2630 V3",
@@ -253,14 +237,6 @@
     "price": 9.75,
     "median": 12.35,
     "sampleSize": 30
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2640",
-    "label": "Xeon E5-2640",
-    "price": 8.08,
-    "median": 10.36,
-    "sampleSize": 10
    },
    {
     "kind": "cpu",
@@ -288,11 +264,19 @@
    },
    {
     "kind": "cpu",
-    "model": "I3-8100",
-    "label": "i3-8100",
-    "price": 8.32,
-    "median": 10.8,
-    "sampleSize": 63
+    "model": "I3-4130",
+    "label": "i3-4130",
+    "price": 4.91,
+    "median": 5.89,
+    "sampleSize": 57
+   },
+   {
+    "kind": "cpu",
+    "model": "I5-3470",
+    "label": "i5-3470",
+    "price": 6.76,
+    "median": 9.73,
+    "sampleSize": 66
    },
    {
     "kind": "cpu",
@@ -301,6 +285,22 @@
     "price": 9.98,
     "median": 10.79,
     "sampleSize": 32
+   },
+   {
+    "kind": "cpu",
+    "model": "I5-4570S",
+    "label": "i5-4570S",
+    "price": 7.99,
+    "median": 9.59,
+    "sampleSize": 14
+   },
+   {
+    "kind": "cpu",
+    "model": "I5-4590",
+    "label": "i5-4590",
+    "price": 9.6,
+    "median": 13.4,
+    "sampleSize": 25
    },
    {
     "kind": "cpu",
@@ -329,8 +329,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 140.8,
-   "estMargin": -4.2,
+   "estRamValue": 141.82,
+   "estMargin": -3.18,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -343,10 +343,52 @@
     }
    ],
    "estPartsValue": 15.6,
-   "estTotalValue": 156.4,
-   "estTotalMargin": 11.4,
+   "estTotalValue": 157.42,
+   "estTotalMargin": 12.42,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
+  },
+  {
+   "id": "v1|267850223067|0",
+   "title": "Dell Precision M6600 1080p i7-2760QM 32GB RAM 500GB SSD 2x1TB HDDs FirePro M6100",
+   "url": "https://www.ebay.co.uk/itm/267850223067",
+   "image": "https://i.ebayimg.com/images/g/rJEAAeSwqTlq53fT/s-l225.jpg",
+   "category": "laptop",
+   "condition": "Used",
+   "location": "LL18***",
+   "listedAt": "2026-11-21T18:45:49.000Z",
+   "price": 83.9,
+   "shipping": null,
+   "totalCost": 83.9,
+   "ramGb": 32,
+   "ramGeneration": "DDR3",
+   "ramForm": "SODIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 33.02,
+   "estMargin": -50.88,
+   "warnings": [
+    "ram-type-assumed",
+    "postage-unknown"
+   ],
+   "parts": [
+    {
+     "kind": "ssd",
+     "label": "500GB SSD",
+     "count": 1,
+     "estValue": 29.32
+    },
+    {
+     "kind": "hdd",
+     "label": "2 x 1TB hard drive",
+     "count": 2,
+     "estValue": 27.68
+    }
+   ],
+   "estPartsValue": 57,
+   "estTotalValue": 90.02,
+   "estTotalMargin": 6.12,
+   "firstSeenAt": "2026-11-29T03:06:10.468Z",
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -388,7 +430,7 @@
    "estTotalValue": 53.05,
    "estTotalMargin": 5.55,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-28T21:48:16.662Z"
+   "lastSeenAt": "2026-11-29T03:06:10.468Z"
   }
  ]
 }
