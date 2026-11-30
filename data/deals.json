@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T03:32:13.261Z",
+ "generatedAt": "2026-11-30T15:42:01.450Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1386,
-  "memoryListingsSampled": 1472,
+  "listingsScanned": 1385,
+  "memoryListingsSampled": 1474,
   "newDealsThisRun": 0
  },
  "referencePrices": [
@@ -14,14 +14,14 @@
    "form": "SODIMM",
    "pricePerGb": 1.25,
    "medianPerGb": 1.63,
-   "sampleSize": 160
+   "sampleSize": 157
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.22,
-   "medianPerGb": 1.37,
-   "sampleSize": 149
+   "medianPerGb": 1.36,
+   "sampleSize": 148
   },
   {
    "generation": "DDR3",
@@ -34,43 +34,43 @@
    "generation": "DDR4",
    "form": "SODIMM",
    "pricePerGb": 2.69,
-   "medianPerGb": 2.97,
-   "sampleSize": 176
+   "medianPerGb": 3.0,
+   "sampleSize": 171
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.12,
-   "medianPerGb": 3.69,
-   "sampleSize": 163
+   "medianPerGb": 3.75,
+   "sampleSize": 168
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.81,
-   "medianPerGb": 3.28,
-   "sampleSize": 176
+   "pricePerGb": 2.78,
+   "medianPerGb": 3.29,
+   "sampleSize": 134
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
    "pricePerGb": 9.37,
-   "medianPerGb": 10.47,
-   "sampleSize": 157
+   "medianPerGb": 10.56,
+   "sampleSize": 162
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
    "pricePerGb": 11.74,
-   "medianPerGb": 12.88,
+   "medianPerGb": 12.65,
    "sampleSize": 34
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 22.88,
-   "medianPerGb": 26.08,
-   "sampleSize": 18
+   "pricePerGb": 23.24,
+   "medianPerGb": 26.25,
+   "sampleSize": 19
   }
  ],
  "deals": [
@@ -102,7 +102,7 @@
    "estTotalValue": 32,
    "estTotalMargin": 10.64,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   },
   {
    "id": "v1|168811632088|0",
@@ -139,7 +139,7 @@
    "estTotalValue": 335.62,
    "estTotalMargin": 106.12,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -169,7 +169,7 @@
    "estTotalValue": 32,
    "estTotalMargin": 10,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   },
   {
    "id": "v1|167031254414|0",
@@ -199,34 +199,34 @@
    "estTotalValue": 507.9,
    "estTotalMargin": 7.9,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0878,
-    "medianPerGb": 0.0976,
-    "sampleSize": 116
+    "pricePerGb": 0.084,
+    "medianPerGb": 0.098,
+    "sampleSize": 119
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0735,
+    "pricePerGb": 0.0731,
     "medianPerGb": 0.0833,
-    "sampleSize": 133
+    "sampleSize": 134
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.018,
+    "pricePerGb": 0.0175,
     "medianPerGb": 0.0216,
-    "sampleSize": 224
+    "sampleSize": 228
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.01,
-    "medianPerGb": 0.0131,
-    "sampleSize": 134
+    "pricePerGb": 0.0097,
+    "medianPerGb": 0.0125,
+    "sampleSize": 131
    }
   ],
   "models": [
@@ -245,6 +245,14 @@
     "price": 17.48,
     "median": 21.93,
     "sampleSize": 10
+   },
+   {
+    "kind": "cpu",
+    "model": "E5-2609 V4",
+    "label": "Xeon E5-2609 v4",
+    "price": 6.2,
+    "median": 10.8,
+    "sampleSize": 5
    },
    {
     "kind": "cpu",
@@ -298,9 +306,9 @@
     "kind": "cpu",
     "model": "I5-4570",
     "label": "i5-4570",
-    "price": 9.95,
+    "price": 9.98,
     "median": 10.79,
-    "sampleSize": 33
+    "sampleSize": 32
    },
    {
     "kind": "cpu",
@@ -340,14 +348,14 @@
      "kind": "ssd",
      "label": "1TB SSD",
      "count": 1,
-     "estValue": 58.8
+     "estValue": 58.48
     }
    ],
-   "estPartsValue": 58.8,
-   "estTotalValue": 74.8,
-   "estTotalMargin": 35.6,
+   "estPartsValue": 58.48,
+   "estTotalValue": 74.48,
+   "estTotalMargin": 35.28,
    "firstSeenAt": "2026-11-29T21:49:48.523Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   },
   {
    "id": "v1|267718215361|0",
@@ -365,8 +373,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 143.87,
-   "estMargin": -1.13,
+   "estRamValue": 142.34,
+   "estMargin": -2.66,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -379,46 +387,10 @@
     }
    ],
    "estPartsValue": 15.6,
-   "estTotalValue": 159.47,
-   "estTotalMargin": 14.47,
+   "estTotalValue": 157.94,
+   "estTotalMargin": 12.94,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
-  },
-  {
-   "id": "v1|880163614338|0",
-   "title": "DELL Inspiron 15 3000 15.6\" FHD (AMD Ryzen 5 3500U, 16GB RAM, 256GB SSD) Laptop",
-   "url": "https://www.ebay.co.uk/itm/880163614338",
-   "image": "https://i.ebayimg.com/images/g/REwAAeSw7phrDLzh/s-l225.jpg",
-   "category": "laptop",
-   "condition": "For parts or not working",
-   "location": "LU5***",
-   "listedAt": "2026-11-30T00:10:03.000Z",
-   "price": 33.98,
-   "shipping": 5.21,
-   "totalCost": 39.19,
-   "ramGb": 16,
-   "ramGeneration": "DDR4",
-   "ramForm": "SODIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 34.43,
-   "estMargin": -4.76,
-   "warnings": [
-    "ram-type-assumed",
-    "untested-or-faulty"
-   ],
-   "parts": [
-    {
-     "kind": "ssd",
-     "label": "256GB SSD",
-     "count": 1,
-     "estValue": 15.05
-    }
-   ],
-   "estPartsValue": 15.05,
-   "estTotalValue": 49.48,
-   "estTotalMargin": 10.29,
-   "firstSeenAt": "2026-11-30T03:32:13.261Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -447,20 +419,20 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14.4
+     "estValue": 14
     },
     {
      "kind": "cpu",
      "label": "i5-4570",
      "count": 1,
-     "estValue": 7.96
+     "estValue": 7.98
     }
    ],
-   "estPartsValue": 22.36,
-   "estTotalValue": 53.59,
-   "estTotalMargin": 6.09,
+   "estPartsValue": 21.98,
+   "estTotalValue": 53.21,
+   "estTotalMargin": 5.71,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-11-30T03:32:13.261Z"
+   "lastSeenAt": "2026-11-30T15:42:01.450Z"
   }
  ]
 }
