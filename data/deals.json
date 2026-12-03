@@ -1,40 +1,40 @@
 {
- "generatedAt": "2026-12-02T05:54:24.430Z",
+ "generatedAt": "2026-12-03T07:46:37.110Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1397,
-  "memoryListingsSampled": 1476,
-  "newDealsThisRun": 0
+  "listingsScanned": 1373,
+  "memoryListingsSampled": 1488,
+  "newDealsThisRun": 1
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.29,
-   "medianPerGb": 1.85,
-   "sampleSize": 160
+   "pricePerGb": 1.3,
+   "medianPerGb": 1.76,
+   "sampleSize": 162
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.22,
-   "medianPerGb": 1.37,
-   "sampleSize": 147
+   "medianPerGb": 1.42,
+   "sampleSize": 148
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.66,
-   "medianPerGb": 0.92,
-   "sampleSize": 174
+   "pricePerGb": 0.63,
+   "medianPerGb": 0.88,
+   "sampleSize": 178
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.69,
-   "medianPerGb": 2.97,
+   "pricePerGb": 2.7,
+   "medianPerGb": 3.09,
    "sampleSize": 171
   },
   {
@@ -42,35 +42,35 @@
    "form": "DIMM",
    "pricePerGb": 3.12,
    "medianPerGb": 3.74,
-   "sampleSize": 165
+   "sampleSize": 157
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.69,
-   "medianPerGb": 3.12,
-   "sampleSize": 155
+   "pricePerGb": 2.81,
+   "medianPerGb": 3.18,
+   "sampleSize": 159
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 9.37,
-   "medianPerGb": 10.03,
-   "sampleSize": 166
+   "pricePerGb": 9.24,
+   "medianPerGb": 10.0,
+   "sampleSize": 169
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.7,
-   "medianPerGb": 12.5,
-   "sampleSize": 37
+   "pricePerGb": 10.53,
+   "medianPerGb": 12.34,
+   "sampleSize": 42
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 23.8,
-   "medianPerGb": 26.08,
-   "sampleSize": 20
+   "pricePerGb": 21.87,
+   "medianPerGb": 25.92,
+   "sampleSize": 21
   }
  ],
  "deals": [
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 540.67,
-   "estMargin": 40.67,
+   "estRamValue": 516.1,
+   "estMargin": 16.1,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 540.67,
-   "estTotalMargin": 40.67,
+   "estTotalValue": 516.1,
+   "estTotalMargin": 16.1,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.02,
-   "estMargin": 11.66,
+   "estRamValue": 33.28,
+   "estMargin": 11.92,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.02,
-   "estTotalMargin": 11.66,
+   "estTotalValue": 33.28,
+   "estTotalMargin": 11.92,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -150,8 +150,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.02,
-   "estMargin": 11.02,
+   "estRamValue": 33.28,
+   "estMargin": 11.28,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -159,10 +159,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.02,
-   "estTotalMargin": 11.02,
+   "estTotalValue": 33.28,
+   "estTotalMargin": 11.28,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   },
   {
    "id": "v1|168811632088|0",
@@ -199,34 +199,69 @@
    "estTotalValue": 337.54,
    "estTotalMargin": 108.04,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+  },
+  {
+   "id": "v1|900138904140|0",
+   "title": "HP Pavilion x360 14-cd2x - Core i5-10210U - 16 GB DDR5 - 512 GB NVMe",
+   "url": "https://www.ebay.co.uk/itm/900138904140",
+   "image": "https://i.ebayimg.com/images/g/fD0AAeSw2QxrD7mu/s-l225.jpg",
+   "category": "laptop",
+   "condition": "Used",
+   "location": "L11***",
+   "listedAt": "2026-12-02T06:38:25.000Z",
+   "price": 104.7,
+   "shipping": 4.27,
+   "totalCost": 108.97,
+   "ramGb": 16,
+   "ramGeneration": "DDR5",
+   "ramForm": "SODIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 118.27,
+   "estMargin": 9.3,
+   "warnings": [
+    "ram-may-be-soldered"
+   ],
+   "parts": [
+    {
+     "kind": "nvme",
+     "label": "512GB NVMe SSD",
+     "count": 1,
+     "estValue": 32.77
+    }
+   ],
+   "estPartsValue": 32.77,
+   "estTotalValue": 151.04,
+   "estTotalMargin": 42.07,
+   "firstSeenAt": "2026-12-03T07:46:37.110Z",
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0864,
-    "medianPerGb": 0.0995,
-    "sampleSize": 118
+    "pricePerGb": 0.08,
+    "medianPerGb": 0.0976,
+    "sampleSize": 120
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0739,
-    "medianPerGb": 0.0833,
-    "sampleSize": 135
+    "pricePerGb": 0.0717,
+    "medianPerGb": 0.0845,
+    "sampleSize": 132
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0173,
+    "pricePerGb": 0.018,
     "medianPerGb": 0.0216,
-    "sampleSize": 232
+    "sampleSize": 228
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
     "medianPerGb": 0.0125,
-    "sampleSize": 130
+    "sampleSize": 133
    }
   ],
   "models": [
@@ -235,40 +270,24 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 6.52,
-    "median": 15.96,
+    "median": 15.93,
     "sampleSize": 9
    },
    {
     "kind": "cpu",
     "model": "E5-2430 V2",
     "label": "Xeon E5-2430 v2",
-    "price": 17.48,
-    "median": 21.91,
+    "price": 17.47,
+    "median": 21.87,
     "sampleSize": 10
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2609 V4",
-    "label": "Xeon E5-2609 v4",
-    "price": 6.2,
-    "median": 10.8,
-    "sampleSize": 5
    },
    {
     "kind": "cpu",
     "model": "E5-2630 V3",
     "label": "Xeon E5-2630 v3",
-    "price": 9.73,
-    "median": 11.87,
+    "price": 9.8,
+    "median": 13.1,
     "sampleSize": 29
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2640",
-    "label": "Xeon E5-2640",
-    "price": 8.08,
-    "median": 10.36,
-    "sampleSize": 10
    },
    {
     "kind": "cpu",
@@ -304,11 +323,19 @@
    },
    {
     "kind": "cpu",
+    "model": "I5-10505",
+    "label": "i5-10505",
+    "price": 68.47,
+    "median": 71.99,
+    "sampleSize": 6
+   },
+   {
+    "kind": "cpu",
     "model": "I5-4570",
     "label": "i5-4570",
-    "price": 9.98,
+    "price": 9.99,
     "median": 10.8,
-    "sampleSize": 32
+    "sampleSize": 33
    },
    {
     "kind": "cpu",
@@ -337,8 +364,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 16.51,
-   "estMargin": -22.69,
+   "estRamValue": 16.64,
+   "estMargin": -22.56,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate"
@@ -348,14 +375,53 @@
      "kind": "ssd",
      "label": "1TB SSD",
      "count": 1,
-     "estValue": 59.12
+     "estValue": 57.36
     }
    ],
-   "estPartsValue": 59.12,
-   "estTotalValue": 75.63,
-   "estTotalMargin": 36.43,
+   "estPartsValue": 57.36,
+   "estTotalValue": 74,
+   "estTotalMargin": 34.8,
    "firstSeenAt": "2026-11-29T21:49:48.523Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+  },
+  {
+   "id": "v1|960265456761|0",
+   "title": "Dell Optiplex 5090 SFF, i5-10505, 16GB DDR5 RAM, 256GB SSD, Win 11 Pro, B-Grade",
+   "url": "https://www.ebay.co.uk/itm/960265456761",
+   "image": "https://i.ebayimg.com/images/g/L2EAAeSwIbdrEEn3/s-l225.jpg",
+   "category": "desktop",
+   "condition": "Used",
+   "location": "KA11***",
+   "listedAt": "2026-12-02T16:53:18.000Z",
+   "price": 180,
+   "shipping": 0,
+   "totalCost": 180,
+   "ramGb": 16,
+   "ramGeneration": "DDR5",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 134.78,
+   "estMargin": -45.22,
+   "warnings": [],
+   "parts": [
+    {
+     "kind": "ssd",
+     "label": "256GB SSD",
+     "count": 1,
+     "estValue": 14.68
+    },
+    {
+     "kind": "cpu",
+     "label": "i5-10505",
+     "count": 1,
+     "estValue": 54.78
+    }
+   ],
+   "estPartsValue": 69.46,
+   "estTotalValue": 204.24,
+   "estTotalMargin": 24.24,
+   "firstSeenAt": "2026-12-03T07:46:37.110Z",
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   },
   {
    "id": "v1|267718215361|0",
@@ -373,8 +439,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 137.73,
-   "estMargin": -7.27,
+   "estRamValue": 143.87,
+   "estMargin": -1.13,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -383,14 +449,14 @@
      "kind": "cpu",
      "label": "2 x Xeon E5-2630 v3",
      "count": 2,
-     "estValue": 15.57
+     "estValue": 15.68
     }
    ],
-   "estPartsValue": 15.57,
-   "estTotalValue": 153.3,
-   "estTotalMargin": 8.3,
+   "estPartsValue": 15.68,
+   "estTotalValue": 159.55,
+   "estTotalMargin": 14.55,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -419,20 +485,20 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 13.84
+     "estValue": 14.4
     },
     {
      "kind": "cpu",
      "label": "i5-4570",
      "count": 1,
-     "estValue": 7.98
+     "estValue": 7.99
     }
    ],
-   "estPartsValue": 21.82,
-   "estTotalValue": 53.05,
-   "estTotalMargin": 5.55,
+   "estPartsValue": 22.39,
+   "estTotalValue": 53.62,
+   "estTotalMargin": 6.12,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-02T05:54:24.430Z"
+   "lastSeenAt": "2026-12-03T07:46:37.110Z"
   }
  ]
 }
