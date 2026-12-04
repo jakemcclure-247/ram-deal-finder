@@ -1,109 +1,79 @@
 {
- "generatedAt": "2026-12-03T07:46:37.110Z",
+ "generatedAt": "2026-12-04T06:52:26.479Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1373,
-  "memoryListingsSampled": 1488,
-  "newDealsThisRun": 1
+  "listingsScanned": 1367,
+  "memoryListingsSampled": 1478,
+  "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.3,
+   "pricePerGb": 1.36,
    "medianPerGb": 1.76,
-   "sampleSize": 162
+   "sampleSize": 166
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.22,
-   "medianPerGb": 1.42,
-   "sampleSize": 148
+   "pricePerGb": 1.2,
+   "medianPerGb": 1.4,
+   "sampleSize": 150
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.63,
-   "medianPerGb": 0.88,
-   "sampleSize": 178
+   "pricePerGb": 0.62,
+   "medianPerGb": 0.87,
+   "sampleSize": 175
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.7,
-   "medianPerGb": 3.09,
-   "sampleSize": 171
+   "pricePerGb": 2.69,
+   "medianPerGb": 3.0,
+   "sampleSize": 180
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.12,
-   "medianPerGb": 3.74,
-   "sampleSize": 157
+   "medianPerGb": 3.73,
+   "sampleSize": 162
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.81,
-   "medianPerGb": 3.18,
-   "sampleSize": 159
+   "pricePerGb": 2.76,
+   "medianPerGb": 3.12,
+   "sampleSize": 166
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 9.24,
-   "medianPerGb": 10.0,
-   "sampleSize": 169
+   "pricePerGb": 9.06,
+   "medianPerGb": 9.97,
+   "sampleSize": 165
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.53,
-   "medianPerGb": 12.34,
-   "sampleSize": 42
+   "pricePerGb": 10.58,
+   "medianPerGb": 12.25,
+   "sampleSize": 36
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 21.87,
-   "medianPerGb": 25.92,
-   "sampleSize": 21
+   "pricePerGb": 23.48,
+   "medianPerGb": 26.55,
+   "sampleSize": 18
   }
  ],
  "deals": [
-  {
-   "id": "v1|167031254414|0",
-   "title": "HP C7000 16x HP BL460c G8 E5-2660 128-Cores 1024GB 1TB RAM Blade Solution",
-   "url": "https://www.ebay.co.uk/itm/167031254414",
-   "image": "https://i.ebayimg.com/images/g/H2wAAOSwXB1nEina/s-l225.jpg",
-   "category": "server",
-   "condition": "Used",
-   "location": "BB7***",
-   "listedAt": "2024-10-18T09:26:57.000Z",
-   "price": 500,
-   "shipping": null,
-   "totalCost": 500,
-   "ramGb": 1024,
-   "ramGeneration": "DDR3",
-   "ramForm": "RDIMM",
-   "ramConfidence": "inferred",
-   "estRamValue": 516.1,
-   "estMargin": 16.1,
-   "warnings": [
-    "ram-size-inferred",
-    "ram-type-assumed",
-    "postage-unknown"
-   ],
-   "parts": [],
-   "estPartsValue": 0,
-   "estTotalValue": 516.1,
-   "estTotalMargin": 16.1,
-   "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
-  },
   {
    "id": "v1|307298112518|0",
    "title": "Dell Inspiron 13.3in AMD Athlon 64 32GB RAM Black Laptop + Adapter Parts",
@@ -120,8 +90,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.28,
-   "estMargin": 11.92,
+   "estRamValue": 34.82,
+   "estMargin": 13.46,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.28,
-   "estTotalMargin": 11.92,
+   "estTotalValue": 34.82,
+   "estTotalMargin": 13.46,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -150,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.28,
-   "estMargin": 11.28,
+   "estRamValue": 34.82,
+   "estMargin": 12.82,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -159,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.28,
-   "estTotalMargin": 11.28,
+   "estTotalValue": 34.82,
+   "estTotalMargin": 12.82,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
    "id": "v1|168811632088|0",
@@ -199,69 +169,64 @@
    "estTotalValue": 337.54,
    "estTotalMargin": 108.04,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
-   "id": "v1|900138904140|0",
-   "title": "HP Pavilion x360 14-cd2x - Core i5-10210U - 16 GB DDR5 - 512 GB NVMe",
-   "url": "https://www.ebay.co.uk/itm/900138904140",
-   "image": "https://i.ebayimg.com/images/g/fD0AAeSw2QxrD7mu/s-l225.jpg",
-   "category": "laptop",
+   "id": "v1|167031254414|0",
+   "title": "HP C7000 16x HP BL460c G8 E5-2660 128-Cores 1024GB 1TB RAM Blade Solution",
+   "url": "https://www.ebay.co.uk/itm/167031254414",
+   "image": "https://i.ebayimg.com/images/g/H2wAAOSwXB1nEina/s-l225.jpg",
+   "category": "server",
    "condition": "Used",
-   "location": "L11***",
-   "listedAt": "2026-12-02T06:38:25.000Z",
-   "price": 104.7,
-   "shipping": 4.27,
-   "totalCost": 108.97,
-   "ramGb": 16,
-   "ramGeneration": "DDR5",
-   "ramForm": "SODIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 118.27,
-   "estMargin": 9.3,
+   "location": "BB7***",
+   "listedAt": "2024-10-18T09:26:57.000Z",
+   "price": 500,
+   "shipping": null,
+   "totalCost": 500,
+   "ramGb": 1024,
+   "ramGeneration": "DDR3",
+   "ramForm": "RDIMM",
+   "ramConfidence": "inferred",
+   "estRamValue": 507.9,
+   "estMargin": 7.9,
    "warnings": [
-    "ram-may-be-soldered"
+    "ram-size-inferred",
+    "ram-type-assumed",
+    "postage-unknown"
    ],
-   "parts": [
-    {
-     "kind": "nvme",
-     "label": "512GB NVMe SSD",
-     "count": 1,
-     "estValue": 32.77
-    }
-   ],
-   "estPartsValue": 32.77,
-   "estTotalValue": 151.04,
-   "estTotalMargin": 42.07,
-   "firstSeenAt": "2026-12-03T07:46:37.110Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 507.9,
+   "estTotalMargin": 7.9,
+   "firstSeenAt": "2026-11-14T09:52:57.525Z",
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.08,
-    "medianPerGb": 0.0976,
-    "sampleSize": 120
+    "pricePerGb": 0.0781,
+    "medianPerGb": 0.0928,
+    "sampleSize": 124
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0717,
-    "medianPerGb": 0.0845,
-    "sampleSize": 132
+    "pricePerGb": 0.0718,
+    "medianPerGb": 0.084,
+    "sampleSize": 137
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.018,
+    "pricePerGb": 0.0186,
     "medianPerGb": 0.0216,
-    "sampleSize": 228
+    "sampleSize": 220
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
     "medianPerGb": 0.0125,
-    "sampleSize": 133
+    "sampleSize": 136
    }
   ],
   "models": [
@@ -270,15 +235,15 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 6.52,
-    "median": 15.93,
+    "median": 15.95,
     "sampleSize": 9
    },
    {
     "kind": "cpu",
     "model": "E5-2430 V2",
     "label": "Xeon E5-2430 v2",
-    "price": 17.47,
-    "median": 21.87,
+    "price": 17.48,
+    "median": 21.9,
     "sampleSize": 10
    },
    {
@@ -319,7 +284,7 @@
     "label": "i3-8100",
     "price": 8.66,
     "median": 10.8,
-    "sampleSize": 63
+    "sampleSize": 64
    },
    {
     "kind": "cpu",
@@ -333,9 +298,9 @@
     "kind": "cpu",
     "model": "I5-4570",
     "label": "i5-4570",
-    "price": 9.99,
+    "price": 9.98,
     "median": 10.8,
-    "sampleSize": 33
+    "sampleSize": 32
    },
    {
     "kind": "cpu",
@@ -344,6 +309,14 @@
     "price": 10.2,
     "median": 15.0,
     "sampleSize": 102
+   },
+   {
+    "kind": "cpu",
+    "model": "I7-3770K",
+    "label": "i7-3770K",
+    "price": 59.99,
+    "median": 83.9,
+    "sampleSize": 5
    }
   ]
  },
@@ -364,8 +337,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 16.64,
-   "estMargin": -22.56,
+   "estRamValue": 17.41,
+   "estMargin": -21.79,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate"
@@ -375,14 +348,14 @@
      "kind": "ssd",
      "label": "1TB SSD",
      "count": 1,
-     "estValue": 57.36
+     "estValue": 57.44
     }
    ],
-   "estPartsValue": 57.36,
-   "estTotalValue": 74,
-   "estTotalMargin": 34.8,
+   "estPartsValue": 57.44,
+   "estTotalValue": 74.85,
+   "estTotalMargin": 35.65,
    "firstSeenAt": "2026-11-29T21:49:48.523Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
    "id": "v1|960265456761|0",
@@ -400,15 +373,15 @@
    "ramGeneration": "DDR5",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 134.78,
-   "estMargin": -45.22,
+   "estRamValue": 135.42,
+   "estMargin": -44.58,
    "warnings": [],
    "parts": [
     {
      "kind": "ssd",
      "label": "256GB SSD",
      "count": 1,
-     "estValue": 14.68
+     "estValue": 14.7
     },
     {
      "kind": "cpu",
@@ -417,11 +390,11 @@
      "estValue": 54.78
     }
    ],
-   "estPartsValue": 69.46,
-   "estTotalValue": 204.24,
-   "estTotalMargin": 24.24,
+   "estPartsValue": 69.48,
+   "estTotalValue": 204.9,
+   "estTotalMargin": 24.9,
    "firstSeenAt": "2026-12-03T07:46:37.110Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
    "id": "v1|267718215361|0",
@@ -439,8 +412,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 143.87,
-   "estMargin": -1.13,
+   "estRamValue": 141.31,
+   "estMargin": -3.69,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -453,10 +426,10 @@
     }
    ],
    "estPartsValue": 15.68,
-   "estTotalValue": 159.55,
-   "estTotalMargin": 14.55,
+   "estTotalValue": 156.99,
+   "estTotalMargin": 11.99,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -474,8 +447,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 31.23,
-   "estMargin": -16.27,
+   "estRamValue": 30.72,
+   "estMargin": -16.78,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -485,20 +458,56 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14.4
+     "estValue": 14.88
     },
     {
      "kind": "cpu",
      "label": "i5-4570",
      "count": 1,
-     "estValue": 7.99
+     "estValue": 7.98
     }
    ],
-   "estPartsValue": 22.39,
-   "estTotalValue": 53.62,
-   "estTotalMargin": 6.12,
+   "estPartsValue": 22.86,
+   "estTotalValue": 53.58,
+   "estTotalMargin": 6.08,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-03T07:46:37.110Z"
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
+  },
+  {
+   "id": "v1|920195932614|0",
+   "title": "Old PC (Parts) - i7 3770k, 32 GB DDR3, 750 PSU, P8Z77-M",
+   "url": "https://www.ebay.co.uk/itm/920195932614",
+   "image": "https://i.ebayimg.com/images/g/bZQAAeSwks5rC0m5/s-l225.jpg",
+   "category": "desktop",
+   "condition": "For parts or not working",
+   "location": "SW11***",
+   "listedAt": "2026-12-03T20:00:01.000Z",
+   "price": 75,
+   "shipping": null,
+   "totalCost": 75,
+   "ramGb": 32,
+   "ramGeneration": "DDR3",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 30.72,
+   "estMargin": -44.28,
+   "warnings": [
+    "untested-or-faulty",
+    "postage-unknown"
+   ],
+   "parts": [
+    {
+     "kind": "cpu",
+     "label": "i7-3770K",
+     "count": 1,
+     "estValue": 47.99
+    }
+   ],
+   "estPartsValue": 47.99,
+   "estTotalValue": 78.71,
+   "estTotalMargin": 3.71,
+   "firstSeenAt": "2026-12-04T06:52:26.479Z",
+   "lastSeenAt": "2026-12-04T06:52:26.479Z"
   }
  ]
 }
