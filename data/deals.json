@@ -1,75 +1,75 @@
 {
- "generatedAt": "2026-12-08T05:09:10.407Z",
+ "generatedAt": "2026-12-08T18:45:03.872Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1391,
-  "memoryListingsSampled": 1492,
+  "listingsScanned": 1343,
+  "memoryListingsSampled": 1496,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.37,
-   "medianPerGb": 1.76,
-   "sampleSize": 155
+   "pricePerGb": 1.38,
+   "medianPerGb": 1.75,
+   "sampleSize": 158
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.22,
+   "pricePerGb": 1.21,
    "medianPerGb": 1.36,
-   "sampleSize": 153
+   "sampleSize": 151
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.62,
-   "medianPerGb": 0.84,
+   "medianPerGb": 0.82,
    "sampleSize": 176
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.57,
-   "medianPerGb": 2.86,
-   "sampleSize": 180
+   "pricePerGb": 2.5,
+   "medianPerGb": 2.94,
+   "sampleSize": 177
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.12,
-   "medianPerGb": 3.75,
-   "sampleSize": 162
+   "pricePerGb": 3.0,
+   "medianPerGb": 3.62,
+   "sampleSize": 165
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.64,
    "medianPerGb": 3.12,
-   "sampleSize": 164
+   "sampleSize": 165
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
    "pricePerGb": 9.19,
-   "medianPerGb": 9.92,
-   "sampleSize": 173
+   "medianPerGb": 9.89,
+   "sampleSize": 174
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.35,
-   "medianPerGb": 12.09,
-   "sampleSize": 50
+   "pricePerGb": 10.39,
+   "medianPerGb": 12.03,
+   "sampleSize": 55
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
    "pricePerGb": 22.49,
-   "medianPerGb": 25.92,
+   "medianPerGb": 25.78,
    "sampleSize": 21
   }
  ],
@@ -90,8 +90,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 35.07,
-   "estMargin": 13.71,
+   "estRamValue": 35.33,
+   "estMargin": 13.97,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 35.07,
-   "estTotalMargin": 13.71,
+   "estTotalValue": 35.33,
+   "estTotalMargin": 13.97,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 35.07,
-   "estMargin": 13.07,
+   "estRamValue": 35.33,
+   "estMargin": 13.33,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 35.07,
-   "estTotalMargin": 13.07,
+   "estTotalValue": 35.33,
+   "estTotalMargin": 13.33,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   },
   {
    "id": "v1|167031254414|0",
@@ -162,7 +162,7 @@
    "estTotalValue": 507.9,
    "estTotalMargin": 7.9,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   }
  ],
  "partPrices": {
@@ -170,26 +170,26 @@
    {
     "kind": "nvme",
     "pricePerGb": 0.084,
-    "medianPerGb": 0.0942,
-    "sampleSize": 120
+    "medianPerGb": 0.0937,
+    "sampleSize": 122
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0699,
-    "medianPerGb": 0.0829,
-    "sampleSize": 144
+    "pricePerGb": 0.072,
+    "medianPerGb": 0.0833,
+    "sampleSize": 138
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0178,
+    "pricePerGb": 0.0175,
     "medianPerGb": 0.0216,
-    "sampleSize": 204
+    "sampleSize": 221
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
-    "medianPerGb": 0.0132,
-    "sampleSize": 125
+    "medianPerGb": 0.013,
+    "sampleSize": 117
    }
   ],
   "models": [
@@ -198,23 +198,15 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 4.67,
-    "median": 6.64,
+    "median": 6.66,
     "sampleSize": 11
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2430 V2",
-    "label": "Xeon E5-2430 v2",
-    "price": 17.47,
-    "median": 21.89,
-    "sampleSize": 10
    },
    {
     "kind": "cpu",
     "model": "E5-2630",
     "label": "Xeon E5-2630",
-    "price": 6.64,
-    "median": 15.95,
+    "price": 6.66,
+    "median": 16.0,
     "sampleSize": 5
    },
    {
@@ -243,6 +235,14 @@
    },
    {
     "kind": "cpu",
+    "model": "E5-2670",
+    "label": "Xeon E5-2670",
+    "price": 6.14,
+    "median": 9.99,
+    "sampleSize": 8
+   },
+   {
+    "kind": "cpu",
     "model": "E5-2690 V2",
     "label": "Xeon E5-2690 v2",
     "price": 123.52,
@@ -261,9 +261,9 @@
     "kind": "cpu",
     "model": "I3-8100",
     "label": "i3-8100",
-    "price": 8.66,
+    "price": 8.65,
     "median": 10.8,
-    "sampleSize": 63
+    "sampleSize": 62
    },
    {
     "kind": "cpu",
@@ -272,6 +272,14 @@
     "price": 9.97,
     "median": 10.8,
     "sampleSize": 31
+   },
+   {
+    "kind": "cpu",
+    "model": "I7-6700",
+    "label": "i7-6700",
+    "price": 29.99,
+    "median": 35.99,
+    "sampleSize": 48
    }
   ]
  },
@@ -302,7 +310,7 @@
      "kind": "ssd",
      "label": "8 x 256GB SSD",
      "count": 8,
-     "estValue": 114.52
+     "estValue": 117.96
     },
     {
      "kind": "cpu",
@@ -311,11 +319,11 @@
      "estValue": 197.63
     }
    ],
-   "estPartsValue": 312.15,
-   "estTotalValue": 439.13,
-   "estTotalMargin": 133.14,
+   "estPartsValue": 315.59,
+   "estTotalValue": 442.57,
+   "estTotalMargin": 136.58,
    "firstSeenAt": "2026-12-04T17:06:23.121Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   },
   {
    "id": "v1|287544610143|0",
@@ -333,8 +341,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 17.54,
-   "estMargin": -19.7,
+   "estRamValue": 17.66,
+   "estMargin": -19.58,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate"
@@ -344,56 +352,14 @@
      "kind": "ssd",
      "label": "1TB SSD",
      "count": 1,
-     "estValue": 55.92
+     "estValue": 57.6
     }
    ],
-   "estPartsValue": 55.92,
-   "estTotalValue": 73.46,
-   "estTotalMargin": 36.22,
+   "estPartsValue": 57.6,
+   "estTotalValue": 75.26,
+   "estTotalMargin": 38.02,
    "firstSeenAt": "2026-11-29T21:49:48.523Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
-  },
-  {
-   "id": "v1|128077869738|0",
-   "title": "HP ProDesk 600 G1 SFF i5-4570 32GB RAM 1TB HDD Windows 10 Pro",
-   "url": "https://www.ebay.co.uk/itm/128077869738",
-   "image": "https://i.ebayimg.com/images/g/vPgAAeSwRzRpsfaQ/s-l225.jpg",
-   "category": "desktop",
-   "condition": "Used",
-   "location": "WF3***",
-   "listedAt": "2026-09-13T21:17:51.000Z",
-   "price": 47.5,
-   "shipping": null,
-   "totalCost": 47.5,
-   "ramGb": 32,
-   "ramGeneration": "DDR3",
-   "ramForm": "DIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 31.23,
-   "estMargin": -16.27,
-   "warnings": [
-    "ram-type-assumed",
-    "postage-unknown"
-   ],
-   "parts": [
-    {
-     "kind": "hdd",
-     "label": "1TB hard drive",
-     "count": 1,
-     "estValue": 14.24
-    },
-    {
-     "kind": "cpu",
-     "label": "i5-4570",
-     "count": 1,
-     "estValue": 7.98
-    }
-   ],
-   "estPartsValue": 22.22,
-   "estTotalValue": 53.45,
-   "estTotalMargin": 5.95,
-   "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   },
   {
    "id": "v1|267718215361|0",
@@ -428,7 +394,49 @@
    "estTotalValue": 150.85,
    "estTotalMargin": 5.85,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-08T05:09:10.407Z"
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+  },
+  {
+   "id": "v1|128077869738|0",
+   "title": "HP ProDesk 600 G1 SFF i5-4570 32GB RAM 1TB HDD Windows 10 Pro",
+   "url": "https://www.ebay.co.uk/itm/128077869738",
+   "image": "https://i.ebayimg.com/images/g/vPgAAeSwRzRpsfaQ/s-l225.jpg",
+   "category": "desktop",
+   "condition": "Used",
+   "location": "WF3***",
+   "listedAt": "2026-09-13T21:17:51.000Z",
+   "price": 47.5,
+   "shipping": null,
+   "totalCost": 47.5,
+   "ramGb": 32,
+   "ramGeneration": "DDR3",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 30.98,
+   "estMargin": -16.52,
+   "warnings": [
+    "ram-type-assumed",
+    "postage-unknown"
+   ],
+   "parts": [
+    {
+     "kind": "hdd",
+     "label": "1TB hard drive",
+     "count": 1,
+     "estValue": 14
+    },
+    {
+     "kind": "cpu",
+     "label": "i5-4570",
+     "count": 1,
+     "estValue": 7.98
+    }
+   ],
+   "estPartsValue": 21.98,
+   "estTotalValue": 52.96,
+   "estTotalMargin": 5.46,
+   "firstSeenAt": "2026-11-14T10:08:45.362Z",
+   "lastSeenAt": "2026-12-08T18:45:03.872Z"
   }
  ]
 }
