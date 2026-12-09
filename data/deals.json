@@ -1,76 +1,76 @@
 {
- "generatedAt": "2026-12-08T18:45:03.872Z",
+ "generatedAt": "2026-12-09T04:52:55.422Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1343,
-  "memoryListingsSampled": 1496,
+  "listingsScanned": 1383,
+  "memoryListingsSampled": 1480,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.38,
+   "pricePerGb": 1.37,
    "medianPerGb": 1.75,
-   "sampleSize": 158
+   "sampleSize": 162
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.21,
    "medianPerGb": 1.36,
-   "sampleSize": 151
+   "sampleSize": 152
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.62,
    "medianPerGb": 0.82,
-   "sampleSize": 176
+   "sampleSize": 179
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.5,
+   "pricePerGb": 2.55,
    "medianPerGb": 2.94,
-   "sampleSize": 177
+   "sampleSize": 178
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.0,
-   "medianPerGb": 3.62,
-   "sampleSize": 165
+   "pricePerGb": 3.11,
+   "medianPerGb": 3.75,
+   "sampleSize": 168
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.64,
+   "pricePerGb": 2.62,
    "medianPerGb": 3.12,
-   "sampleSize": 165
+   "sampleSize": 164
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
    "pricePerGb": 9.19,
-   "medianPerGb": 9.89,
-   "sampleSize": 174
+   "medianPerGb": 9.99,
+   "sampleSize": 171
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.39,
-   "medianPerGb": 12.03,
-   "sampleSize": 55
+   "pricePerGb": 10.31,
+   "medianPerGb": 12.34,
+   "sampleSize": 41
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 22.49,
-   "medianPerGb": 25.78,
-   "sampleSize": 21
+   "pricePerGb": 23.59,
+   "medianPerGb": 26.08,
+   "sampleSize": 20
   }
  ],
  "deals": [
@@ -90,8 +90,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 35.33,
-   "estMargin": 13.97,
+   "estRamValue": 35.07,
+   "estMargin": 13.71,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 35.33,
-   "estTotalMargin": 13.97,
+   "estTotalValue": 35.07,
+   "estTotalMargin": 13.71,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 35.33,
-   "estMargin": 13.33,
+   "estRamValue": 35.07,
+   "estMargin": 13.07,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 35.33,
-   "estTotalMargin": 13.33,
+   "estTotalValue": 35.07,
+   "estTotalMargin": 13.07,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   },
   {
    "id": "v1|167031254414|0",
@@ -162,34 +162,34 @@
    "estTotalValue": 507.9,
    "estTotalMargin": 7.9,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.084,
-    "medianPerGb": 0.0937,
-    "sampleSize": 122
+    "pricePerGb": 0.085,
+    "medianPerGb": 0.095,
+    "sampleSize": 108
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.072,
+    "pricePerGb": 0.0705,
     "medianPerGb": 0.0833,
-    "sampleSize": 138
+    "sampleSize": 122
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.0175,
     "medianPerGb": 0.0216,
-    "sampleSize": 221
+    "sampleSize": 225
    },
    {
     "kind": "sas",
     "pricePerGb": 0.01,
-    "medianPerGb": 0.013,
-    "sampleSize": 117
+    "medianPerGb": 0.0131,
+    "sampleSize": 118
    }
   ],
   "models": [
@@ -200,6 +200,14 @@
     "price": 4.67,
     "median": 6.66,
     "sampleSize": 11
+   },
+   {
+    "kind": "cpu",
+    "model": "E5-2430 V2",
+    "label": "Xeon E5-2430 v2",
+    "price": 17.49,
+    "median": 21.96,
+    "sampleSize": 10
    },
    {
     "kind": "cpu",
@@ -235,14 +243,6 @@
    },
    {
     "kind": "cpu",
-    "model": "E5-2670",
-    "label": "Xeon E5-2670",
-    "price": 6.14,
-    "median": 9.99,
-    "sampleSize": 8
-   },
-   {
-    "kind": "cpu",
     "model": "E5-2690 V2",
     "label": "Xeon E5-2690 v2",
     "price": 123.52,
@@ -272,14 +272,6 @@
     "price": 9.97,
     "median": 10.8,
     "sampleSize": 31
-   },
-   {
-    "kind": "cpu",
-    "model": "I7-6700",
-    "label": "i7-6700",
-    "price": 29.99,
-    "median": 35.99,
-    "sampleSize": 48
    }
   ]
  },
@@ -310,7 +302,7 @@
      "kind": "ssd",
      "label": "8 x 256GB SSD",
      "count": 8,
-     "estValue": 117.96
+     "estValue": 115.51
     },
     {
      "kind": "cpu",
@@ -319,11 +311,11 @@
      "estValue": 197.63
     }
    ],
-   "estPartsValue": 315.59,
-   "estTotalValue": 442.57,
-   "estTotalMargin": 136.58,
+   "estPartsValue": 313.14,
+   "estTotalValue": 440.12,
+   "estTotalMargin": 134.13,
    "firstSeenAt": "2026-12-04T17:06:23.121Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   },
   {
    "id": "v1|287544610143|0",
@@ -341,8 +333,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 17.66,
-   "estMargin": -19.58,
+   "estRamValue": 17.54,
+   "estMargin": -19.7,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate"
@@ -352,49 +344,14 @@
      "kind": "ssd",
      "label": "1TB SSD",
      "count": 1,
-     "estValue": 57.6
+     "estValue": 56.4
     }
    ],
-   "estPartsValue": 57.6,
-   "estTotalValue": 75.26,
-   "estTotalMargin": 38.02,
+   "estPartsValue": 56.4,
+   "estTotalValue": 73.94,
+   "estTotalMargin": 36.7,
    "firstSeenAt": "2026-11-29T21:49:48.523Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
-  },
-  {
-   "id": "v1|267718215361|0",
-   "title": "Intel HNS2600TP S2600TP Compute Module Node 2x Eight-Core E5-2630v3 64GB Memory",
-   "url": "https://www.ebay.co.uk/itm/267718215361",
-   "image": "https://i.ebayimg.com/images/g/MEYAAeSwCOdqSknJ/s-l225.jpg",
-   "category": "server",
-   "condition": "Opened – never used",
-   "location": "TW13***",
-   "listedAt": "2026-07-05T12:11:12.000Z",
-   "price": 145,
-   "shipping": 0,
-   "totalCost": 145,
-   "ramGb": 64,
-   "ramGeneration": "DDR4",
-   "ramForm": "RDIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 135.17,
-   "estMargin": -9.83,
-   "warnings": [
-    "ram-type-assumed"
-   ],
-   "parts": [
-    {
-     "kind": "cpu",
-     "label": "2 x Xeon E5-2630 v3",
-     "count": 2,
-     "estValue": 15.68
-    }
-   ],
-   "estPartsValue": 15.68,
-   "estTotalValue": 150.85,
-   "estTotalMargin": 5.85,
-   "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -436,7 +393,42 @@
    "estTotalValue": 52.96,
    "estTotalMargin": 5.46,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-08T18:45:03.872Z"
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
+  },
+  {
+   "id": "v1|267718215361|0",
+   "title": "Intel HNS2600TP S2600TP Compute Module Node 2x Eight-Core E5-2630v3 64GB Memory",
+   "url": "https://www.ebay.co.uk/itm/267718215361",
+   "image": "https://i.ebayimg.com/images/g/MEYAAeSwCOdqSknJ/s-l225.jpg",
+   "category": "server",
+   "condition": "Opened – never used",
+   "location": "TW13***",
+   "listedAt": "2026-07-05T12:11:12.000Z",
+   "price": 145,
+   "shipping": 0,
+   "totalCost": 145,
+   "ramGb": 64,
+   "ramGeneration": "DDR4",
+   "ramForm": "RDIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 134.14,
+   "estMargin": -10.86,
+   "warnings": [
+    "ram-type-assumed"
+   ],
+   "parts": [
+    {
+     "kind": "cpu",
+     "label": "2 x Xeon E5-2630 v3",
+     "count": 2,
+     "estValue": 15.68
+    }
+   ],
+   "estPartsValue": 15.68,
+   "estTotalValue": 149.82,
+   "estTotalMargin": 4.82,
+   "firstSeenAt": "2026-11-14T10:08:45.362Z",
+   "lastSeenAt": "2026-12-09T04:52:55.422Z"
   }
  ]
 }
