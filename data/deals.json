@@ -1,32 +1,32 @@
 {
- "generatedAt": "2026-12-19T08:03:53.450Z",
+ "generatedAt": "2026-12-19T14:18:56.656Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1355,
-  "memoryListingsSampled": 1493,
+  "listingsScanned": 1366,
+  "memoryListingsSampled": 1491,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.32,
-   "medianPerGb": 1.65,
-   "sampleSize": 160
+   "pricePerGb": 1.34,
+   "medianPerGb": 1.63,
+   "sampleSize": 162
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.15,
-   "medianPerGb": 1.35,
-   "sampleSize": 145
+   "medianPerGb": 1.36,
+   "sampleSize": 148
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.65,
+   "pricePerGb": 0.66,
    "medianPerGb": 0.83,
    "sampleSize": 180
   },
@@ -34,15 +34,15 @@
    "generation": "DDR4",
    "form": "SODIMM",
    "pricePerGb": 2.5,
-   "medianPerGb": 2.94,
+   "medianPerGb": 2.89,
    "sampleSize": 180
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.12,
+   "pricePerGb": 3.24,
    "medianPerGb": 3.75,
-   "sampleSize": 172
+   "sampleSize": 171
   },
   {
    "generation": "DDR4",
@@ -55,22 +55,22 @@
    "generation": "DDR5",
    "form": "SODIMM",
    "pricePerGb": 8.54,
-   "medianPerGb": 9.47,
-   "sampleSize": 177
+   "medianPerGb": 9.5,
+   "sampleSize": 178
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.15,
-   "medianPerGb": 12.0,
-   "sampleSize": 51
+   "pricePerGb": 10.14,
+   "medianPerGb": 11.87,
+   "sampleSize": 52
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
    "pricePerGb": 21.48,
-   "medianPerGb": 25.0,
-   "sampleSize": 17
+   "medianPerGb": 25.46,
+   "sampleSize": 16
   }
  ],
  "deals": [
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 532.48,
-   "estMargin": 32.48,
+   "estRamValue": 540.67,
+   "estMargin": 40.67,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 532.48,
-   "estTotalMargin": 32.48,
+   "estTotalValue": 540.67,
+   "estTotalMargin": 40.67,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   },
   {
    "id": "v1|377745240198|0",
@@ -120,15 +120,15 @@
    "ramGeneration": "DDR5",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 129.92,
-   "estMargin": 16.93,
+   "estRamValue": 129.79,
+   "estMargin": 16.8,
    "warnings": [],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 129.92,
-   "estTotalMargin": 16.93,
+   "estTotalValue": 129.79,
+   "estTotalMargin": 16.8,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -146,8 +146,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.79,
-   "estMargin": 12.43,
+   "estRamValue": 34.3,
+   "estMargin": 12.94,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -155,10 +155,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.79,
-   "estTotalMargin": 12.43,
+   "estTotalValue": 34.3,
+   "estTotalMargin": 12.94,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -176,8 +176,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 33.79,
-   "estMargin": 11.79,
+   "estRamValue": 34.3,
+   "estMargin": 12.3,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -185,10 +185,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 33.79,
-   "estTotalMargin": 11.79,
+   "estTotalValue": 34.3,
+   "estTotalMargin": 12.3,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   },
   {
    "id": "v1|377745234531|0",
@@ -206,35 +206,35 @@
    "ramGeneration": "DDR5",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 129.92,
-   "estMargin": 9.93,
+   "estRamValue": 129.79,
+   "estMargin": 9.8,
    "warnings": [],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 129.92,
-   "estTotalMargin": 9.93,
+   "estTotalValue": 129.79,
+   "estTotalMargin": 9.8,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.085,
+    "pricePerGb": 0.0845,
     "medianPerGb": 0.0943,
-    "sampleSize": 119
+    "sampleSize": 115
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.07,
-    "medianPerGb": 0.082,
-    "sampleSize": 141
+    "pricePerGb": 0.0683,
+    "medianPerGb": 0.0803,
+    "sampleSize": 138
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0173,
-    "medianPerGb": 0.0216,
+    "pricePerGb": 0.0174,
+    "medianPerGb": 0.0218,
     "sampleSize": 220
    },
    {
@@ -355,7 +355,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 13.84
+     "estValue": 13.92
     },
     {
      "kind": "cpu",
@@ -364,11 +364,11 @@
      "estValue": 7.64
     }
    ],
-   "estPartsValue": 21.48,
-   "estTotalValue": 50.92,
-   "estTotalMargin": 3.42,
+   "estPartsValue": 21.56,
+   "estTotalValue": 51,
+   "estTotalMargin": 3.5,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -401,7 +401,7 @@
    "estTotalValue": 22.36,
    "estTotalMargin": 0.16,
    "firstSeenAt": "2026-12-18T08:27:08.818Z",
-   "lastSeenAt": "2026-12-19T08:03:53.450Z"
+   "lastSeenAt": "2026-12-19T14:18:56.656Z"
   }
  ]
 }
