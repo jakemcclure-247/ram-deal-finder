@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T01:24:24.895Z",
+ "generatedAt": "2026-12-19T08:03:53.450Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1377,
-  "memoryListingsSampled": 1492,
+  "listingsScanned": 1355,
+  "memoryListingsSampled": 1493,
   "newDealsThisRun": 0
  },
  "referencePrices": [
@@ -13,8 +13,8 @@
    "generation": "DDR3",
    "form": "SODIMM",
    "pricePerGb": 1.32,
-   "medianPerGb": 1.63,
-   "sampleSize": 161
+   "medianPerGb": 1.65,
+   "sampleSize": 160
   },
   {
    "generation": "DDR3",
@@ -26,37 +26,37 @@
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.66,
+   "pricePerGb": 0.65,
    "medianPerGb": 0.83,
-   "sampleSize": 182
+   "sampleSize": 180
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
    "pricePerGb": 2.5,
    "medianPerGb": 2.94,
-   "sampleSize": 182
+   "sampleSize": 180
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.25,
+   "pricePerGb": 3.12,
    "medianPerGb": 3.75,
-   "sampleSize": 175
+   "sampleSize": 172
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.5,
    "medianPerGb": 2.97,
-   "sampleSize": 178
+   "sampleSize": 176
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.49,
-   "medianPerGb": 9.53,
-   "sampleSize": 174
+   "pricePerGb": 8.54,
+   "medianPerGb": 9.47,
+   "sampleSize": 177
   },
   {
    "generation": "DDR5",
@@ -69,8 +69,8 @@
    "generation": "DDR5",
    "form": "RDIMM",
    "pricePerGb": 21.48,
-   "medianPerGb": 25.46,
-   "sampleSize": 16
+   "medianPerGb": 25.0,
+   "sampleSize": 17
   }
  ],
  "deals": [
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 540.67,
-   "estMargin": 40.67,
+   "estRamValue": 532.48,
+   "estMargin": 32.48,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 540.67,
-   "estTotalMargin": 40.67,
+   "estTotalValue": 532.48,
+   "estTotalMargin": 32.48,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   },
   {
    "id": "v1|377745240198|0",
@@ -128,7 +128,7 @@
    "estTotalValue": 129.92,
    "estTotalMargin": 16.93,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -158,7 +158,7 @@
    "estTotalValue": 33.79,
    "estTotalMargin": 12.43,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -188,7 +188,7 @@
    "estTotalValue": 33.79,
    "estTotalMargin": 11.79,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   },
   {
    "id": "v1|377745234531|0",
@@ -214,34 +214,34 @@
    "estTotalValue": 129.92,
    "estTotalMargin": 9.93,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0859,
+    "pricePerGb": 0.085,
     "medianPerGb": 0.0943,
-    "sampleSize": 117
+    "sampleSize": 119
    },
    {
     "kind": "ssd",
     "pricePerGb": 0.07,
     "medianPerGb": 0.082,
-    "sampleSize": 131
+    "sampleSize": 141
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0175,
+    "pricePerGb": 0.0173,
     "medianPerGb": 0.0216,
-    "sampleSize": 218
+    "sampleSize": 220
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.011,
+    "pricePerGb": 0.0112,
     "medianPerGb": 0.015,
-    "sampleSize": 118
+    "sampleSize": 123
    }
   ],
   "models": [
@@ -258,15 +258,15 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 6.52,
-    "median": 16.04,
+    "median": 15.98,
     "sampleSize": 9
    },
    {
     "kind": "cpu",
     "model": "E5-2430 V2",
     "label": "Xeon E5-2430 v2",
-    "price": 17.5,
-    "median": 22.02,
+    "price": 17.48,
+    "median": 21.93,
     "sampleSize": 10
    },
    {
@@ -355,7 +355,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14
+     "estValue": 13.84
     },
     {
      "kind": "cpu",
@@ -364,11 +364,11 @@
      "estValue": 7.64
     }
    ],
-   "estPartsValue": 21.64,
-   "estTotalValue": 51.08,
-   "estTotalMargin": 3.58,
+   "estPartsValue": 21.48,
+   "estTotalValue": 50.92,
+   "estTotalMargin": 3.42,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -401,7 +401,7 @@
    "estTotalValue": 22.36,
    "estTotalMargin": 0.16,
    "firstSeenAt": "2026-12-18T08:27:08.818Z",
-   "lastSeenAt": "2026-12-19T01:24:24.895Z"
+   "lastSeenAt": "2026-12-19T08:03:53.450Z"
   }
  ]
 }
