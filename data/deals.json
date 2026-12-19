@@ -1,61 +1,61 @@
 {
- "generatedAt": "2026-12-18T22:09:27.578Z",
+ "generatedAt": "2026-12-19T01:24:24.895Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1356,
-  "memoryListingsSampled": 1493,
-  "newDealsThisRun": 2
+  "listingsScanned": 1377,
+  "memoryListingsSampled": 1492,
+  "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
    "pricePerGb": 1.32,
-   "medianPerGb": 1.66,
-   "sampleSize": 162
+   "medianPerGb": 1.63,
+   "sampleSize": 161
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.15,
    "medianPerGb": 1.35,
-   "sampleSize": 147
+   "sampleSize": 145
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.66,
    "medianPerGb": 0.83,
-   "sampleSize": 183
+   "sampleSize": 182
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
    "pricePerGb": 2.5,
-   "medianPerGb": 2.9,
+   "medianPerGb": 2.94,
    "sampleSize": 182
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.13,
-   "medianPerGb": 3.74,
-   "sampleSize": 174
+   "pricePerGb": 3.25,
+   "medianPerGb": 3.75,
+   "sampleSize": 175
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.5,
    "medianPerGb": 2.97,
-   "sampleSize": 174
+   "sampleSize": 178
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.45,
-   "medianPerGb": 9.47,
+   "pricePerGb": 8.49,
+   "medianPerGb": 9.53,
    "sampleSize": 174
   },
   {
@@ -102,7 +102,7 @@
    "estTotalValue": 540.67,
    "estTotalMargin": 40.67,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   },
   {
    "id": "v1|377745240198|0",
@@ -128,7 +128,7 @@
    "estTotalValue": 129.92,
    "estTotalMargin": 16.93,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -158,7 +158,7 @@
    "estTotalValue": 33.79,
    "estTotalMargin": 12.43,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -188,7 +188,7 @@
    "estTotalValue": 33.79,
    "estTotalMargin": 11.79,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   },
   {
    "id": "v1|377745234531|0",
@@ -214,34 +214,34 @@
    "estTotalValue": 129.92,
    "estTotalMargin": 9.93,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.085,
-    "medianPerGb": 0.0953,
-    "sampleSize": 120
+    "pricePerGb": 0.0859,
+    "medianPerGb": 0.0943,
+    "sampleSize": 117
    },
    {
     "kind": "ssd",
     "pricePerGb": 0.07,
-    "medianPerGb": 0.0812,
-    "sampleSize": 134
+    "medianPerGb": 0.082,
+    "sampleSize": 131
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0176,
-    "medianPerGb": 0.0219,
-    "sampleSize": 212
+    "pricePerGb": 0.0175,
+    "medianPerGb": 0.0216,
+    "sampleSize": 218
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.0111,
+    "pricePerGb": 0.011,
     "medianPerGb": 0.015,
-    "sampleSize": 121
+    "sampleSize": 118
    }
   ],
   "models": [
@@ -355,7 +355,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14.08
+     "estValue": 14
     },
     {
      "kind": "cpu",
@@ -364,11 +364,11 @@
      "estValue": 7.64
     }
    ],
-   "estPartsValue": 21.72,
-   "estTotalValue": 51.16,
-   "estTotalMargin": 3.66,
+   "estPartsValue": 21.64,
+   "estTotalValue": 51.08,
+   "estTotalMargin": 3.58,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -401,7 +401,7 @@
    "estTotalValue": 22.36,
    "estTotalMargin": 0.16,
    "firstSeenAt": "2026-12-18T08:27:08.818Z",
-   "lastSeenAt": "2026-12-18T22:09:27.578Z"
+   "lastSeenAt": "2026-12-19T01:24:24.895Z"
   }
  ]
 }
