@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T23:10:29.720Z",
+ "generatedAt": "2026-12-20T05:16:24.488Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1324,
-  "memoryListingsSampled": 1486,
+  "listingsScanned": 1323,
+  "memoryListingsSampled": 1485,
   "newDealsThisRun": 0
  },
  "referencePrices": [
@@ -13,29 +13,29 @@
    "generation": "DDR3",
    "form": "SODIMM",
    "pricePerGb": 1.36,
-   "medianPerGb": 1.67,
-   "sampleSize": 166
+   "medianPerGb": 1.75,
+   "sampleSize": 164
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.22,
-   "medianPerGb": 1.36,
-   "sampleSize": 147
+   "pricePerGb": 1.15,
+   "medianPerGb": 1.35,
+   "sampleSize": 148
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
-   "pricePerGb": 0.67,
-   "medianPerGb": 0.84,
-   "sampleSize": 180
+   "pricePerGb": 0.66,
+   "medianPerGb": 0.83,
+   "sampleSize": 178
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.62,
+   "pricePerGb": 2.57,
    "medianPerGb": 2.94,
-   "sampleSize": 177
+   "sampleSize": 175
   },
   {
    "generation": "DDR4",
@@ -48,14 +48,14 @@
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.5,
-   "medianPerGb": 2.97,
-   "sampleSize": 175
+   "medianPerGb": 3.0,
+   "sampleSize": 173
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.46,
-   "medianPerGb": 9.37,
+   "pricePerGb": 8.53,
+   "medianPerGb": 9.38,
    "sampleSize": 172
   },
   {
@@ -90,8 +90,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "inferred",
-   "estRamValue": 548.86,
-   "estMargin": 48.86,
+   "estRamValue": 540.67,
+   "estMargin": 40.67,
    "warnings": [
     "ram-size-inferred",
     "ram-type-assumed",
@@ -99,10 +99,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 548.86,
-   "estTotalMargin": 48.86,
+   "estTotalValue": 540.67,
+   "estTotalMargin": 40.67,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|377745240198|0",
@@ -128,7 +128,7 @@
    "estTotalValue": 129.41,
    "estTotalMargin": 16.42,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -158,7 +158,7 @@
    "estTotalValue": 34.82,
    "estTotalMargin": 13.46,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -188,7 +188,7 @@
    "estTotalValue": 34.82,
    "estTotalMargin": 12.82,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|377745234531|0",
@@ -214,34 +214,34 @@
    "estTotalValue": 129.41,
    "estTotalMargin": 9.42,
    "firstSeenAt": "2026-12-18T22:09:27.578Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0852,
-    "medianPerGb": 0.0946,
-    "sampleSize": 114
+    "pricePerGb": 0.0879,
+    "medianPerGb": 0.095,
+    "sampleSize": 113
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0717,
-    "medianPerGb": 0.082,
-    "sampleSize": 144
+    "pricePerGb": 0.07,
+    "medianPerGb": 0.0811,
+    "sampleSize": 145
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0173,
-    "medianPerGb": 0.0216,
-    "sampleSize": 220
+    "pricePerGb": 0.0175,
+    "medianPerGb": 0.0218,
+    "sampleSize": 212
    },
    {
     "kind": "sas",
     "pricePerGb": 0.0111,
     "medianPerGb": 0.015,
-    "sampleSize": 125
+    "sampleSize": 127
    }
   ],
   "models": [
@@ -352,8 +352,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 68.61,
-   "estMargin": -25.69,
+   "estRamValue": 67.58,
+   "estMargin": -26.72,
    "warnings": [
     "ram-type-assumed",
     "untested-or-faulty",
@@ -368,10 +368,10 @@
     }
    ],
    "estPartsValue": 31.97,
-   "estTotalValue": 100.58,
-   "estTotalMargin": 6.28,
+   "estTotalValue": 99.55,
+   "estTotalMargin": 5.25,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -389,8 +389,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 31.23,
-   "estMargin": -16.27,
+   "estRamValue": 29.44,
+   "estMargin": -18.06,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -400,7 +400,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 13.84
+     "estValue": 14
     },
     {
      "kind": "cpu",
@@ -409,11 +409,11 @@
      "estValue": 7.64
     }
    ],
-   "estPartsValue": 21.48,
-   "estTotalValue": 52.71,
-   "estTotalMargin": 5.21,
+   "estPartsValue": 21.64,
+   "estTotalValue": 51.08,
+   "estTotalMargin": 3.58,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -431,8 +431,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 15.62,
-   "estMargin": -6.58,
+   "estRamValue": 14.72,
+   "estMargin": -7.48,
    "warnings": [],
    "parts": [
     {
@@ -443,10 +443,10 @@
     }
    ],
    "estPartsValue": 7.64,
-   "estTotalValue": 23.26,
-   "estTotalMargin": 1.06,
+   "estTotalValue": 22.36,
+   "estTotalMargin": 0.16,
    "firstSeenAt": "2026-12-18T08:27:08.818Z",
-   "lastSeenAt": "2026-12-19T23:10:29.720Z"
+   "lastSeenAt": "2026-12-20T05:16:24.488Z"
   }
  ]
 }
