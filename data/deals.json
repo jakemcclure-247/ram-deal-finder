@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T15:57:43.495Z",
+ "generatedAt": "2026-12-22T21:33:15.651Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1337,
-  "memoryListingsSampled": 1495,
+  "listingsScanned": 1330,
+  "memoryListingsSampled": 1490,
   "newDealsThisRun": 0
  },
  "referencePrices": [
@@ -13,21 +13,21 @@
    "generation": "DDR3",
    "form": "SODIMM",
    "pricePerGb": 1.33,
-   "medianPerGb": 1.62,
-   "sampleSize": 170
+   "medianPerGb": 1.63,
+   "sampleSize": 169
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
    "pricePerGb": 1.15,
    "medianPerGb": 1.36,
-   "sampleSize": 142
+   "sampleSize": 145
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.67,
-   "medianPerGb": 0.84,
+   "medianPerGb": 0.83,
    "sampleSize": 184
   },
   {
@@ -35,42 +35,42 @@
    "form": "SODIMM",
    "pricePerGb": 2.64,
    "medianPerGb": 2.87,
-   "sampleSize": 176
+   "sampleSize": 173
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.12,
    "medianPerGb": 3.75,
-   "sampleSize": 177
+   "sampleSize": 179
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.5,
-   "medianPerGb": 3.12,
+   "medianPerGb": 3.09,
    "sampleSize": 175
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.35,
+   "pricePerGb": 8.33,
    "medianPerGb": 9.38,
-   "sampleSize": 173
+   "sampleSize": 172
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.47,
-   "medianPerGb": 12.49,
-   "sampleSize": 49
+   "pricePerGb": 10.43,
+   "medianPerGb": 12.48,
+   "sampleSize": 48
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 22.78,
-   "medianPerGb": 25.62,
-   "sampleSize": 16
+   "pricePerGb": 23.21,
+   "medianPerGb": 25.92,
+   "sampleSize": 17
   }
  ],
  "deals": [
@@ -102,7 +102,7 @@
    "estTotalValue": 548.86,
    "estTotalMargin": 48.86,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-22T15:57:43.495Z"
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -132,7 +132,7 @@
    "estTotalValue": 34.05,
    "estTotalMargin": 12.69,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-22T15:57:43.495Z"
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -162,7 +162,7 @@
    "estTotalValue": 34.05,
    "estTotalMargin": 12.05,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-22T15:57:43.495Z"
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
   }
  ],
  "partPrices": {
@@ -170,26 +170,26 @@
    {
     "kind": "nvme",
     "pricePerGb": 0.084,
-    "medianPerGb": 0.0941,
-    "sampleSize": 114
+    "medianPerGb": 0.095,
+    "sampleSize": 115
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.069,
-    "medianPerGb": 0.081,
-    "sampleSize": 150
+    "pricePerGb": 0.07,
+    "medianPerGb": 0.0812,
+    "sampleSize": 142
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0186,
+    "pricePerGb": 0.019,
     "medianPerGb": 0.0225,
-    "sampleSize": 224
+    "sampleSize": 217
    },
    {
     "kind": "sas",
     "pricePerGb": 0.0106,
-    "medianPerGb": 0.0133,
-    "sampleSize": 123
+    "medianPerGb": 0.0145,
+    "sampleSize": 126
    }
   ],
   "models": [
@@ -271,7 +271,7 @@
     "label": "i5-4670K",
     "price": 16.15,
     "median": 21.5,
-    "sampleSize": 31
+    "sampleSize": 32
    }
   ]
  },
@@ -311,7 +311,7 @@
    "estTotalValue": 99.14,
    "estTotalMargin": 4.84,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-22T15:57:43.495Z"
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -340,7 +340,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14.88
+     "estValue": 15.2
     },
     {
      "kind": "cpu",
@@ -349,11 +349,46 @@
      "estValue": 7.47
     }
    ],
-   "estPartsValue": 22.35,
-   "estTotalValue": 51.79,
-   "estTotalMargin": 4.29,
+   "estPartsValue": 22.67,
+   "estTotalValue": 52.11,
+   "estTotalMargin": 4.61,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-22T15:57:43.495Z"
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
+  },
+  {
+   "id": "v1|128255133883|0",
+   "title": "Working tower E3-1220 4C/4T, 16GB DDR3, Radeon HD5450, 2x gigabit ethernet",
+   "url": "https://www.ebay.co.uk/itm/128255133883",
+   "image": "https://i.ebayimg.com/images/g/AogAAeSwhMBrItxK/s-l225.jpg",
+   "category": "desktop",
+   "condition": "Used",
+   "location": "NE1***",
+   "listedAt": "2026-12-16T18:56:19.000Z",
+   "price": 16.15,
+   "shipping": null,
+   "totalCost": 16.15,
+   "ramGb": 16,
+   "ramGeneration": "DDR3",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 14.72,
+   "estMargin": -1.43,
+   "warnings": [
+    "postage-unknown"
+   ],
+   "parts": [
+    {
+     "kind": "cpu",
+     "label": "Xeon E3-1220",
+     "count": 1,
+     "estValue": 5.2
+    }
+   ],
+   "estPartsValue": 5.2,
+   "estTotalValue": 19.92,
+   "estTotalMargin": 3.77,
+   "firstSeenAt": "2026-12-22T21:33:15.651Z",
+   "lastSeenAt": "2026-12-22T21:33:15.651Z"
   }
  ]
 }
