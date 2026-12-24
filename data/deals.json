@@ -1,25 +1,25 @@
 {
- "generatedAt": "2026-12-24T08:58:53.174Z",
+ "generatedAt": "2026-12-24T17:20:27.115Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1327,
-  "memoryListingsSampled": 1496,
+  "listingsScanned": 1343,
+  "memoryListingsSampled": 1494,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.35,
+   "pricePerGb": 1.34,
    "medianPerGb": 1.63,
-   "sampleSize": 172
+   "sampleSize": 174
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.16,
+   "pricePerGb": 1.13,
    "medianPerGb": 1.36,
    "sampleSize": 142
   },
@@ -27,28 +27,28 @@
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.67,
-   "medianPerGb": 0.87,
-   "sampleSize": 182
+   "medianPerGb": 0.88,
+   "sampleSize": 183
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.51,
+   "pricePerGb": 2.53,
    "medianPerGb": 2.92,
    "sampleSize": 174
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.21,
+   "pricePerGb": 3.29,
    "medianPerGb": 3.75,
-   "sampleSize": 175
+   "sampleSize": 177
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
    "pricePerGb": 2.5,
-   "medianPerGb": 3.0,
+   "medianPerGb": 2.97,
    "sampleSize": 174
   },
   {
@@ -56,57 +56,24 @@
    "form": "SODIMM",
    "pricePerGb": 8.52,
    "medianPerGb": 9.37,
-   "sampleSize": 175
+   "sampleSize": 171
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.14,
-   "medianPerGb": 12.02,
-   "sampleSize": 52
+   "pricePerGb": 10.47,
+   "medianPerGb": 12.07,
+   "sampleSize": 49
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 21.78,
+   "pricePerGb": 21.48,
    "medianPerGb": 26.08,
    "sampleSize": 16
   }
  ],
  "deals": [
-  {
-   "id": "v1|900192417742|0",
-   "title": "HP ProLiant DL380 Gen9 2x Xeon E5-2650 V4 256GB DDR4 2 x PSU -No HDDs",
-   "url": "https://www.ebay.co.uk/itm/900192417742",
-   "image": "https://i.ebayimg.com/images/g/i88AAeSwhPVrK~wm/s-l225.jpg",
-   "category": "server",
-   "condition": "Used",
-   "location": "RG40***",
-   "listedAt": "2026-12-23T16:52:40.000Z",
-   "price": 459.99,
-   "shipping": 0,
-   "totalCost": 459.99,
-   "ramGb": 256,
-   "ramGeneration": "DDR4",
-   "ramForm": "RDIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 512,
-   "estMargin": 52.01,
-   "warnings": [],
-   "parts": [
-    {
-     "kind": "cpu",
-     "label": "2 x Xeon E5-2650 v4",
-     "count": 2,
-     "estValue": 26.72
-    }
-   ],
-   "estPartsValue": 26.72,
-   "estTotalValue": 538.72,
-   "estTotalMargin": 78.73,
-   "firstSeenAt": "2026-12-23T19:07:35.919Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
-  },
   {
    "id": "v1|167031254414|0",
    "title": "HP C7000 16x HP BL460c G8 E5-2660 128-Cores 1024GB 1TB RAM Blade Solution",
@@ -135,7 +102,7 @@
    "estTotalValue": 548.86,
    "estTotalMargin": 48.86,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
+   "lastSeenAt": "2026-12-24T17:20:27.115Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -153,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.56,
-   "estMargin": 13.2,
+   "estRamValue": 34.3,
+   "estMargin": 12.94,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -162,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.56,
-   "estTotalMargin": 13.2,
+   "estTotalValue": 34.3,
+   "estTotalMargin": 12.94,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
+   "lastSeenAt": "2026-12-24T17:20:27.115Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -183,8 +150,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.56,
-   "estMargin": 12.56,
+   "estRamValue": 34.3,
+   "estMargin": 12.3,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -192,37 +159,37 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.56,
-   "estTotalMargin": 12.56,
+   "estTotalValue": 34.3,
+   "estTotalMargin": 12.3,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
+   "lastSeenAt": "2026-12-24T17:20:27.115Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.084,
-    "medianPerGb": 0.095,
-    "sampleSize": 120
+    "pricePerGb": 0.0846,
+    "medianPerGb": 0.0973,
+    "sampleSize": 121
    },
    {
     "kind": "ssd",
     "pricePerGb": 0.0719,
     "medianPerGb": 0.0821,
-    "sampleSize": 143
+    "sampleSize": 142
    },
    {
     "kind": "hdd",
-    "pricePerGb": 0.0185,
-    "medianPerGb": 0.022,
-    "sampleSize": 225
+    "pricePerGb": 0.0195,
+    "medianPerGb": 0.0225,
+    "sampleSize": 227
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.0107,
+    "pricePerGb": 0.011,
     "medianPerGb": 0.015,
-    "sampleSize": 127
+    "sampleSize": 132
    }
   ],
   "models": [
@@ -254,24 +221,8 @@
     "kind": "cpu",
     "model": "E5-2650 V2",
     "label": "Xeon E5-2650 v2",
-    "price": 6.19,
-    "median": 10.8,
-    "sampleSize": 6
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2650 V4",
-    "label": "Xeon E5-2650 v4",
-    "price": 16.7,
-    "median": 24.21,
-    "sampleSize": 13
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2698 V3",
-    "label": "Xeon E5-2698 v3",
-    "price": 24.0,
-    "median": 24.99,
+    "price": 6.52,
+    "median": 15.08,
     "sampleSize": 5
    },
    {
@@ -279,8 +230,24 @@
     "model": "I3-3220",
     "label": "i3-3220",
     "price": 4.37,
-    "median": 6.51,
-    "sampleSize": 61
+    "median": 6.25,
+    "sampleSize": 62
+   },
+   {
+    "kind": "cpu",
+    "model": "I3-4130",
+    "label": "i3-4130",
+    "price": 4.91,
+    "median": 5.47,
+    "sampleSize": 58
+   },
+   {
+    "kind": "cpu",
+    "model": "I3-8100",
+    "label": "i3-8100",
+    "price": 9.84,
+    "median": 10.8,
+    "sampleSize": 59
    },
    {
     "kind": "cpu",
@@ -329,14 +296,14 @@
      "kind": "sas",
      "label": "3.6TB SAS hard drive",
      "count": 1,
-     "estValue": 30.82
+     "estValue": 31.68
     }
    ],
-   "estPartsValue": 30.82,
-   "estTotalValue": 99.43,
-   "estTotalMargin": 5.13,
+   "estPartsValue": 31.68,
+   "estTotalValue": 100.29,
+   "estTotalMargin": 5.99,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
+   "lastSeenAt": "2026-12-24T17:20:27.115Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -354,8 +321,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 29.7,
-   "estMargin": -17.8,
+   "estRamValue": 28.93,
+   "estMargin": -18.57,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -365,7 +332,7 @@
      "kind": "hdd",
      "label": "1TB hard drive",
      "count": 1,
-     "estValue": 14.8
+     "estValue": 15.6
     },
     {
      "kind": "cpu",
@@ -374,44 +341,11 @@
      "estValue": 7.42
     }
    ],
-   "estPartsValue": 22.22,
-   "estTotalValue": 51.92,
-   "estTotalMargin": 4.42,
+   "estPartsValue": 23.02,
+   "estTotalValue": 51.95,
+   "estTotalMargin": 4.45,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
-  },
-  {
-   "id": "v1|336920941781|0",
-   "title": "I5 4570 16gb Ddr3 Ram Combo",
-   "url": "https://www.ebay.co.uk/itm/336920941781",
-   "image": "https://i.ebayimg.com/images/g/pC8AAOSwA3tnlMyg/s-l225.jpg",
-   "category": "desktop",
-   "condition": "Used",
-   "location": "LS6***",
-   "listedAt": "2026-11-28T14:07:56.000Z",
-   "price": 18.82,
-   "shipping": 3.38,
-   "totalCost": 22.2,
-   "ramGb": 16,
-   "ramGeneration": "DDR3",
-   "ramForm": "DIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 14.85,
-   "estMargin": -7.35,
-   "warnings": [],
-   "parts": [
-    {
-     "kind": "cpu",
-     "label": "i5-4570",
-     "count": 1,
-     "estValue": 7.42
-    }
-   ],
-   "estPartsValue": 7.42,
-   "estTotalValue": 22.27,
-   "estTotalMargin": 0.07,
-   "firstSeenAt": "2026-12-24T00:29:42.943Z",
-   "lastSeenAt": "2026-12-24T08:58:53.174Z"
+   "lastSeenAt": "2026-12-24T17:20:27.115Z"
   }
  ]
 }
