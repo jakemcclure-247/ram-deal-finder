@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-12-27T01:40:16.189Z",
+ "generatedAt": "2026-12-27T08:58:41.925Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1366,
-  "memoryListingsSampled": 1484,
+  "listingsScanned": 1325,
+  "memoryListingsSampled": 1487,
   "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.36,
-   "medianPerGb": 1.63,
+   "pricePerGb": 1.35,
+   "medianPerGb": 1.75,
    "sampleSize": 166
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.15,
+   "pricePerGb": 1.2,
    "medianPerGb": 1.36,
-   "sampleSize": 139
+   "sampleSize": 141
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.68,
    "medianPerGb": 0.91,
-   "sampleSize": 182
+   "sampleSize": 183
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.64,
-   "medianPerGb": 2.97,
-   "sampleSize": 170
+   "pricePerGb": 2.63,
+   "medianPerGb": 2.95,
+   "sampleSize": 171
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.34,
-   "medianPerGb": 3.94,
-   "sampleSize": 175
+   "pricePerGb": 3.25,
+   "medianPerGb": 3.75,
+   "sampleSize": 173
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.59,
-   "medianPerGb": 3.06,
-   "sampleSize": 163
+   "pricePerGb": 2.62,
+   "medianPerGb": 3.09,
+   "sampleSize": 167
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.69,
+   "pricePerGb": 8.61,
    "medianPerGb": 9.38,
-   "sampleSize": 172
+   "sampleSize": 171
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.35,
-   "medianPerGb": 12.48,
-   "sampleSize": 46
+   "pricePerGb": 10.29,
+   "medianPerGb": 12.47,
+   "sampleSize": 47
   },
   {
    "generation": "DDR5",
@@ -102,7 +102,7 @@
    "estTotalValue": 557.06,
    "estTotalMargin": 57.06,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.82,
-   "estMargin": 13.46,
+   "estRamValue": 34.56,
+   "estMargin": 13.2,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.82,
-   "estTotalMargin": 13.46,
+   "estTotalValue": 34.56,
+   "estTotalMargin": 13.2,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -150,8 +150,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.82,
-   "estMargin": 12.82,
+   "estRamValue": 34.56,
+   "estMargin": 12.56,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -159,65 +159,37 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.82,
-   "estTotalMargin": 12.82,
+   "estTotalValue": 34.56,
+   "estTotalMargin": 12.56,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
-  },
-  {
-   "id": "v1|307158419992|0",
-   "title": "Zoostorm Tower PC | Intel i5 7th Gen @ 3.00GHz | 16GB DDR4 | Tested",
-   "url": "https://www.ebay.co.uk/itm/307158419992",
-   "image": "https://i.ebayimg.com/images/g/XmQAAeSwIR1ql-ps/s-l225.jpg",
-   "category": "desktop",
-   "condition": "Used",
-   "location": "TF4***",
-   "listedAt": "2026-09-02T09:23:00.000Z",
-   "price": 42.3,
-   "shipping": null,
-   "totalCost": 42.3,
-   "ramGb": 16,
-   "ramGeneration": "DDR4",
-   "ramForm": "DIMM",
-   "ramConfidence": "stated",
-   "estRamValue": 42.75,
-   "estMargin": 0.45,
-   "warnings": [
-    "postage-unknown"
-   ],
-   "parts": [],
-   "estPartsValue": 0,
-   "estTotalValue": 42.75,
-   "estTotalMargin": 0.45,
-   "firstSeenAt": "2026-12-25T06:24:04.504Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0875,
-    "medianPerGb": 0.0976,
+    "pricePerGb": 0.0863,
+    "medianPerGb": 0.0973,
     "sampleSize": 115
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0703,
-    "medianPerGb": 0.0829,
-    "sampleSize": 129
+    "pricePerGb": 0.0717,
+    "medianPerGb": 0.0826,
+    "sampleSize": 131
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.02,
-    "medianPerGb": 0.0239,
-    "sampleSize": 213
+    "medianPerGb": 0.0236,
+    "sampleSize": 214
    },
    {
     "kind": "sas",
     "pricePerGb": 0.0112,
-    "medianPerGb": 0.0152,
-    "sampleSize": 135
+    "medianPerGb": 0.015,
+    "sampleSize": 137
    }
   ],
   "models": [
@@ -227,6 +199,14 @@
     "label": "Xeon E5-2407",
     "price": 5.73,
     "median": 8.71,
+    "sampleSize": 7
+   },
+   {
+    "kind": "cpu",
+    "model": "E5-2430 V2",
+    "label": "Xeon E5-2430 v2",
+    "price": 15.5,
+    "median": 22.02,
     "sampleSize": 7
    },
    {
@@ -260,14 +240,6 @@
     "price": 4.37,
     "median": 6.09,
     "sampleSize": 62
-   },
-   {
-    "kind": "cpu",
-    "model": "I3-4130",
-    "label": "i3-4130",
-    "price": 4.91,
-    "median": 5.47,
-    "sampleSize": 58
    },
    {
     "kind": "cpu",
@@ -331,7 +303,7 @@
    "estTotalValue": 101.89,
    "estTotalMargin": 7.59,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   },
   {
    "id": "v1|128077869738|0",
@@ -349,8 +321,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 29.44,
-   "estMargin": -18.06,
+   "estRamValue": 30.72,
+   "estMargin": -16.78,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -370,10 +342,10 @@
     }
    ],
    "estPartsValue": 23.47,
-   "estTotalValue": 52.91,
-   "estTotalMargin": 5.41,
+   "estTotalValue": 54.19,
+   "estTotalMargin": 6.69,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   },
   {
    "id": "v1|267718215361|0",
@@ -391,8 +363,8 @@
    "ramGeneration": "DDR4",
    "ramForm": "RDIMM",
    "ramConfidence": "stated",
-   "estRamValue": 132.61,
-   "estMargin": -12.39,
+   "estRamValue": 134.14,
+   "estMargin": -10.86,
    "warnings": [
     "ram-type-assumed"
    ],
@@ -405,10 +377,43 @@
     }
    ],
    "estPartsValue": 14.26,
-   "estTotalValue": 146.87,
-   "estTotalMargin": 1.87,
+   "estTotalValue": 148.4,
+   "estTotalMargin": 3.4,
    "firstSeenAt": "2026-12-26T22:00:59.415Z",
-   "lastSeenAt": "2026-12-27T01:40:16.189Z"
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
+  },
+  {
+   "id": "v1|336920941781|0",
+   "title": "I5 4570 16gb Ddr3 Ram Combo",
+   "url": "https://www.ebay.co.uk/itm/336920941781",
+   "image": "https://i.ebayimg.com/images/g/pC8AAOSwA3tnlMyg/s-l225.jpg",
+   "category": "desktop",
+   "condition": "Used",
+   "location": "LS6***",
+   "listedAt": "2026-11-28T14:07:56.000Z",
+   "price": 18.82,
+   "shipping": 3.38,
+   "totalCost": 22.2,
+   "ramGb": 16,
+   "ramGeneration": "DDR3",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 15.36,
+   "estMargin": -6.84,
+   "warnings": [],
+   "parts": [
+    {
+     "kind": "cpu",
+     "label": "i5-4570",
+     "count": 1,
+     "estValue": 7.47
+    }
+   ],
+   "estPartsValue": 7.47,
+   "estTotalValue": 22.83,
+   "estTotalMargin": 0.63,
+   "firstSeenAt": "2026-12-27T08:58:41.925Z",
+   "lastSeenAt": "2026-12-27T08:58:41.925Z"
   }
  ]
 }
