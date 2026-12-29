@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T03:03:12.096Z",
+ "generatedAt": "2026-12-29T12:46:02.159Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1398,
-  "memoryListingsSampled": 1488,
+  "listingsScanned": 1409,
+  "memoryListingsSampled": 1487,
   "newDealsThisRun": 1
  },
  "referencePrices": [
@@ -14,20 +14,20 @@
    "form": "SODIMM",
    "pricePerGb": 1.35,
    "medianPerGb": 1.63,
-   "sampleSize": 171
+   "sampleSize": 168
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.21,
-   "medianPerGb": 1.36,
-   "sampleSize": 144
+   "pricePerGb": 1.22,
+   "medianPerGb": 1.37,
+   "sampleSize": 150
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.68,
-   "medianPerGb": 0.91,
+   "medianPerGb": 0.93,
    "sampleSize": 182
   },
   {
@@ -35,35 +35,35 @@
    "form": "SODIMM",
    "pricePerGb": 2.69,
    "medianPerGb": 3.0,
-   "sampleSize": 172
+   "sampleSize": 171
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.34,
-   "medianPerGb": 3.99,
+   "medianPerGb": 3.94,
    "sampleSize": 165
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.54,
-   "medianPerGb": 2.97,
-   "sampleSize": 168
-  },
-  {
-   "generation": "DDR5",
-   "form": "SODIMM",
-   "pricePerGb": 8.75,
-   "medianPerGb": 9.38,
+   "pricePerGb": 2.53,
+   "medianPerGb": 3.06,
    "sampleSize": 167
   },
   {
    "generation": "DDR5",
+   "form": "SODIMM",
+   "pricePerGb": 8.54,
+   "medianPerGb": 9.37,
+   "sampleSize": 170
+  },
+  {
+   "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 10.82,
+   "pricePerGb": 11.01,
    "medianPerGb": 12.47,
-   "sampleSize": 44
+   "sampleSize": 46
   },
   {
    "generation": "DDR5",
@@ -102,7 +102,7 @@
    "estTotalValue": 557.06,
    "estTotalMargin": 57.06,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -132,7 +132,7 @@
    "estTotalValue": 34.56,
    "estTotalMargin": 13.2,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -162,7 +162,35 @@
    "estTotalValue": 34.56,
    "estTotalMargin": 12.56,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
+  },
+  {
+   "id": "v1|307355710700|0",
+   "title": "Dell PowerEdge R810 4x Intel Xeon E7-4850 512GB DDR3 RAM, 2.4TB Storage",
+   "url": "https://www.ebay.co.uk/itm/307355710700",
+   "image": "https://i.ebayimg.com/images/g/PtkAAeSwVCJrIGkh/s-l225.jpg",
+   "category": "server",
+   "condition": "Used",
+   "location": "L14***",
+   "listedAt": "2026-12-27T15:17:24.000Z",
+   "price": 271.1,
+   "shipping": null,
+   "totalCost": 271.1,
+   "ramGb": 512,
+   "ramGeneration": "DDR3",
+   "ramForm": "RDIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 278.53,
+   "estMargin": 7.43,
+   "warnings": [
+    "postage-unknown"
+   ],
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 278.53,
+   "estTotalMargin": 7.43,
+   "firstSeenAt": "2026-12-29T12:46:02.159Z",
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   },
   {
    "id": "v1|307158419992|0",
@@ -190,34 +218,34 @@
    "estTotalValue": 42.75,
    "estTotalMargin": 0.45,
    "firstSeenAt": "2026-12-29T03:03:12.096Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0884,
+    "pricePerGb": 0.0891,
     "medianPerGb": 0.0977,
-    "sampleSize": 106
+    "sampleSize": 113
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0724,
-    "medianPerGb": 0.0833,
-    "sampleSize": 126
+    "pricePerGb": 0.0723,
+    "medianPerGb": 0.083,
+    "sampleSize": 139
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.02,
-    "medianPerGb": 0.0244,
-    "sampleSize": 209
+    "medianPerGb": 0.024,
+    "sampleSize": 218
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.0106,
+    "pricePerGb": 0.0105,
     "medianPerGb": 0.015,
-    "sampleSize": 134
+    "sampleSize": 133
    }
   ],
   "models": [
@@ -226,7 +254,7 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 5.73,
-    "median": 8.71,
+    "median": 8.68,
     "sampleSize": 7
    },
    {
@@ -265,8 +293,8 @@
     "kind": "cpu",
     "model": "I3-4130",
     "label": "i3-4130",
-    "price": 4.91,
-    "median": 5.47,
+    "price": 4.82,
+    "median": 5.45,
     "sampleSize": 58
    },
    {
@@ -312,8 +340,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 30.98,
-   "estMargin": -16.52,
+   "estRamValue": 31.23,
+   "estMargin": -16.27,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -333,10 +361,10 @@
     }
    ],
    "estPartsValue": 23.31,
-   "estTotalValue": 54.29,
-   "estTotalMargin": 6.79,
+   "estTotalValue": 54.54,
+   "estTotalMargin": 7.04,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   },
   {
    "id": "v1|287785320874|0",
@@ -366,14 +394,14 @@
      "kind": "sas",
      "label": "3.6TB SAS hard drive",
      "count": 1,
-     "estValue": 30.53
+     "estValue": 30.24
     }
    ],
-   "estPartsValue": 30.53,
-   "estTotalValue": 100.16,
-   "estTotalMargin": 5.86,
+   "estPartsValue": 30.24,
+   "estTotalValue": 99.87,
+   "estTotalMargin": 5.57,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -391,8 +419,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 15.49,
-   "estMargin": -6.71,
+   "estRamValue": 15.62,
+   "estMargin": -6.58,
    "warnings": [],
    "parts": [
     {
@@ -403,10 +431,10 @@
     }
    ],
    "estPartsValue": 7.31,
-   "estTotalValue": 22.8,
-   "estTotalMargin": 0.6,
+   "estTotalValue": 22.93,
+   "estTotalMargin": 0.73,
    "firstSeenAt": "2026-12-28T19:13:14.091Z",
-   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+   "lastSeenAt": "2026-12-29T12:46:02.159Z"
   }
  ]
 }
