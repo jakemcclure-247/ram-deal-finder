@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-28T19:13:14.091Z",
+ "generatedAt": "2026-12-29T03:03:12.096Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1361,
-  "memoryListingsSampled": 1483,
-  "newDealsThisRun": 0
+  "listingsScanned": 1398,
+  "memoryListingsSampled": 1488,
+  "newDealsThisRun": 1
  },
  "referencePrices": [
   {
@@ -14,20 +14,20 @@
    "form": "SODIMM",
    "pricePerGb": 1.35,
    "medianPerGb": 1.63,
-   "sampleSize": 172
+   "sampleSize": 171
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.2,
+   "pricePerGb": 1.21,
    "medianPerGb": 1.36,
-   "sampleSize": 141
+   "sampleSize": 144
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.68,
-   "medianPerGb": 0.94,
+   "medianPerGb": 0.91,
    "sampleSize": 182
   },
   {
@@ -35,42 +35,42 @@
    "form": "SODIMM",
    "pricePerGb": 2.69,
    "medianPerGb": 3.0,
-   "sampleSize": 168
+   "sampleSize": 172
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
-   "pricePerGb": 3.27,
-   "medianPerGb": 3.9,
-   "sampleSize": 167
+   "pricePerGb": 3.34,
+   "medianPerGb": 3.99,
+   "sampleSize": 165
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.5,
+   "pricePerGb": 2.54,
    "medianPerGb": 2.97,
-   "sampleSize": 171
+   "sampleSize": 168
   },
   {
    "generation": "DDR5",
    "form": "SODIMM",
-   "pricePerGb": 8.69,
+   "pricePerGb": 8.75,
    "medianPerGb": 9.38,
-   "sampleSize": 169
+   "sampleSize": 167
   },
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 11.33,
-   "medianPerGb": 12.48,
-   "sampleSize": 46
+   "pricePerGb": 10.82,
+   "medianPerGb": 12.47,
+   "sampleSize": 44
   },
   {
    "generation": "DDR5",
    "form": "RDIMM",
-   "pricePerGb": 24.22,
-   "medianPerGb": 26.33,
-   "sampleSize": 14
+   "pricePerGb": 24.48,
+   "medianPerGb": 26.41,
+   "sampleSize": 15
   }
  ],
  "deals": [
@@ -102,7 +102,7 @@
    "estTotalValue": 557.06,
    "estTotalMargin": 57.06,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -132,7 +132,7 @@
    "estTotalValue": 34.56,
    "estTotalMargin": 13.2,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -162,28 +162,56 @@
    "estTotalValue": 34.56,
    "estTotalMargin": 12.56,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
+  },
+  {
+   "id": "v1|307158419992|0",
+   "title": "Zoostorm Tower PC | Intel i5 7th Gen @ 3.00GHz | 16GB DDR4 | Tested",
+   "url": "https://www.ebay.co.uk/itm/307158419992",
+   "image": "https://i.ebayimg.com/images/g/XmQAAeSwIR1ql-ps/s-l225.jpg",
+   "category": "desktop",
+   "condition": "Used",
+   "location": "TF4***",
+   "listedAt": "2026-09-02T09:23:00.000Z",
+   "price": 42.3,
+   "shipping": null,
+   "totalCost": 42.3,
+   "ramGb": 16,
+   "ramGeneration": "DDR4",
+   "ramForm": "DIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 42.75,
+   "estMargin": 0.45,
+   "warnings": [
+    "postage-unknown"
+   ],
+   "parts": [],
+   "estPartsValue": 0,
+   "estTotalValue": 42.75,
+   "estTotalMargin": 0.45,
+   "firstSeenAt": "2026-12-29T03:03:12.096Z",
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0912,
+    "pricePerGb": 0.0884,
     "medianPerGb": 0.0977,
-    "sampleSize": 111
+    "sampleSize": 106
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0731,
+    "pricePerGb": 0.0724,
     "medianPerGb": 0.0833,
-    "sampleSize": 128
+    "sampleSize": 126
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.02,
-    "medianPerGb": 0.024,
-    "sampleSize": 208
+    "medianPerGb": 0.0244,
+    "sampleSize": 209
    },
    {
     "kind": "sas",
@@ -199,14 +227,6 @@
     "label": "Xeon E5-2407",
     "price": 5.73,
     "median": 8.71,
-    "sampleSize": 7
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2430 V2",
-    "label": "Xeon E5-2430 v2",
-    "price": 15.5,
-    "median": 22.02,
     "sampleSize": 7
    },
    {
@@ -238,8 +258,16 @@
     "model": "I3-3220",
     "label": "i3-3220",
     "price": 4.37,
-    "median": 5.99,
-    "sampleSize": 61
+    "median": 6.09,
+    "sampleSize": 62
+   },
+   {
+    "kind": "cpu",
+    "model": "I3-4130",
+    "label": "i3-4130",
+    "price": 4.91,
+    "median": 5.47,
+    "sampleSize": 58
    },
    {
     "kind": "cpu",
@@ -284,8 +312,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 30.72,
-   "estMargin": -16.78,
+   "estRamValue": 30.98,
+   "estMargin": -16.52,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -305,10 +333,10 @@
     }
    ],
    "estPartsValue": 23.31,
-   "estTotalValue": 54.03,
-   "estTotalMargin": 6.53,
+   "estTotalValue": 54.29,
+   "estTotalMargin": 6.79,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   },
   {
    "id": "v1|287785320874|0",
@@ -345,7 +373,7 @@
    "estTotalValue": 100.16,
    "estTotalMargin": 5.86,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -363,8 +391,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 15.36,
-   "estMargin": -6.84,
+   "estRamValue": 15.49,
+   "estMargin": -6.71,
    "warnings": [],
    "parts": [
     {
@@ -375,10 +403,10 @@
     }
    ],
    "estPartsValue": 7.31,
-   "estTotalValue": 22.67,
-   "estTotalMargin": 0.47,
+   "estTotalValue": 22.8,
+   "estTotalMargin": 0.6,
    "firstSeenAt": "2026-12-28T19:13:14.091Z",
-   "lastSeenAt": "2026-12-28T19:13:14.091Z"
+   "lastSeenAt": "2026-12-29T03:03:12.096Z"
   }
  ]
 }
