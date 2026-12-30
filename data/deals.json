@@ -1,55 +1,55 @@
 {
- "generatedAt": "2026-12-30T02:46:51.358Z",
+ "generatedAt": "2026-12-30T11:59:21.393Z",
  "marketplace": "EBAY_GB",
  "currency": "GBP",
  "affiliateLinks": false,
  "stats": {
-  "listingsScanned": 1422,
-  "memoryListingsSampled": 1488,
-  "newDealsThisRun": 1
+  "listingsScanned": 1420,
+  "memoryListingsSampled": 1494,
+  "newDealsThisRun": 0
  },
  "referencePrices": [
   {
    "generation": "DDR3",
    "form": "SODIMM",
-   "pricePerGb": 1.34,
+   "pricePerGb": 1.35,
    "medianPerGb": 1.63,
    "sampleSize": 164
   },
   {
    "generation": "DDR3",
    "form": "DIMM",
-   "pricePerGb": 1.2,
+   "pricePerGb": 1.22,
    "medianPerGb": 1.36,
-   "sampleSize": 146
+   "sampleSize": 151
   },
   {
    "generation": "DDR3",
    "form": "RDIMM",
    "pricePerGb": 0.68,
    "medianPerGb": 0.94,
-   "sampleSize": 184
+   "sampleSize": 183
   },
   {
    "generation": "DDR4",
    "form": "SODIMM",
-   "pricePerGb": 2.69,
-   "medianPerGb": 3.08,
-   "sampleSize": 179
+   "pricePerGb": 2.66,
+   "medianPerGb": 3.03,
+   "sampleSize": 175
   },
   {
    "generation": "DDR4",
    "form": "DIMM",
    "pricePerGb": 3.34,
    "medianPerGb": 3.99,
-   "sampleSize": 170
+   "sampleSize": 173
   },
   {
    "generation": "DDR4",
    "form": "RDIMM",
-   "pricePerGb": 2.5,
-   "medianPerGb": 3.06,
-   "sampleSize": 169
+   "pricePerGb": 2.56,
+   "medianPerGb": 3.09,
+   "sampleSize": 168
   },
   {
    "generation": "DDR5",
@@ -61,9 +61,9 @@
   {
    "generation": "DDR5",
    "form": "DIMM",
-   "pricePerGb": 11.85,
-   "medianPerGb": 12.57,
-   "sampleSize": 46
+   "pricePerGb": 11.25,
+   "medianPerGb": 12.49,
+   "sampleSize": 47
   },
   {
    "generation": "DDR5",
@@ -102,7 +102,7 @@
    "estTotalValue": 557.06,
    "estTotalMargin": 57.06,
    "firstSeenAt": "2026-11-14T09:52:57.525Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|307298112518|0",
@@ -120,8 +120,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.3,
-   "estMargin": 12.94,
+   "estRamValue": 34.56,
+   "estMargin": 13.2,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -129,10 +129,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.3,
-   "estTotalMargin": 12.94,
+   "estTotalValue": 34.56,
+   "estTotalMargin": 13.2,
    "firstSeenAt": "2026-11-24T02:57:23.161Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|800675916851|0",
@@ -150,8 +150,8 @@
    "ramGeneration": null,
    "ramForm": "SODIMM",
    "ramConfidence": "stated",
-   "estRamValue": 34.3,
-   "estMargin": 12.3,
+   "estRamValue": 34.56,
+   "estMargin": 12.56,
    "warnings": [
     "ram-type-unknown",
     "ram-price-approximate",
@@ -159,10 +159,10 @@
    ],
    "parts": [],
    "estPartsValue": 0,
-   "estTotalValue": 34.3,
-   "estTotalMargin": 12.3,
+   "estTotalValue": 34.56,
+   "estTotalMargin": 12.56,
    "firstSeenAt": "2026-11-15T01:59:23.112Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|307355710700|0",
@@ -190,7 +190,7 @@
    "estTotalValue": 278.53,
    "estTotalMargin": 7.43,
    "firstSeenAt": "2026-12-29T12:46:02.159Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|307158419992|0",
@@ -218,34 +218,34 @@
    "estTotalValue": 42.75,
    "estTotalMargin": 0.45,
    "firstSeenAt": "2026-12-30T02:46:51.358Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   }
  ],
  "partPrices": {
   "drives": [
    {
     "kind": "nvme",
-    "pricePerGb": 0.0879,
-    "medianPerGb": 0.0976,
-    "sampleSize": 111
+    "pricePerGb": 0.09,
+    "medianPerGb": 0.0995,
+    "sampleSize": 117
    },
    {
     "kind": "ssd",
-    "pricePerGb": 0.0721,
-    "medianPerGb": 0.0827,
-    "sampleSize": 140
+    "pricePerGb": 0.0742,
+    "medianPerGb": 0.0831,
+    "sampleSize": 137
    },
    {
     "kind": "hdd",
     "pricePerGb": 0.02,
-    "medianPerGb": 0.024,
-    "sampleSize": 205
+    "medianPerGb": 0.0237,
+    "sampleSize": 204
    },
    {
     "kind": "sas",
-    "pricePerGb": 0.0106,
+    "pricePerGb": 0.0105,
     "medianPerGb": 0.015,
-    "sampleSize": 133
+    "sampleSize": 132
    }
   ],
   "models": [
@@ -254,16 +254,8 @@
     "model": "E5-2407",
     "label": "Xeon E5-2407",
     "price": 5.73,
-    "median": 8.68,
+    "median": 8.67,
     "sampleSize": 7
-   },
-   {
-    "kind": "cpu",
-    "model": "E5-2630",
-    "label": "Xeon E5-2630",
-    "price": 8.68,
-    "median": 15.92,
-    "sampleSize": 5
    },
    {
     "kind": "cpu",
@@ -340,8 +332,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 30.72,
-   "estMargin": -16.78,
+   "estRamValue": 31.23,
+   "estMargin": -16.27,
    "warnings": [
     "ram-type-assumed",
     "postage-unknown"
@@ -361,10 +353,10 @@
     }
    ],
    "estPartsValue": 23.35,
-   "estTotalValue": 54.07,
-   "estTotalMargin": 6.57,
+   "estTotalValue": 54.58,
+   "estTotalMargin": 7.08,
    "firstSeenAt": "2026-11-14T10:08:45.362Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|287785320874|0",
@@ -394,14 +386,14 @@
      "kind": "sas",
      "label": "3.6TB SAS hard drive",
      "count": 1,
-     "estValue": 30.53
+     "estValue": 30.24
     }
    ],
-   "estPartsValue": 30.53,
-   "estTotalValue": 100.16,
-   "estTotalMargin": 5.86,
+   "estPartsValue": 30.24,
+   "estTotalValue": 99.87,
+   "estTotalMargin": 5.57,
    "firstSeenAt": "2026-12-19T19:53:11.109Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   },
   {
    "id": "v1|336920941781|0",
@@ -419,8 +411,8 @@
    "ramGeneration": "DDR3",
    "ramForm": "DIMM",
    "ramConfidence": "stated",
-   "estRamValue": 15.36,
-   "estMargin": -6.84,
+   "estRamValue": 15.62,
+   "estMargin": -6.58,
    "warnings": [],
    "parts": [
     {
@@ -431,10 +423,45 @@
     }
    ],
    "estPartsValue": 7.35,
-   "estTotalValue": 22.71,
-   "estTotalMargin": 0.51,
+   "estTotalValue": 22.97,
+   "estTotalMargin": 0.77,
    "firstSeenAt": "2026-12-28T19:13:14.091Z",
-   "lastSeenAt": "2026-12-30T02:46:51.358Z"
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
+  },
+  {
+   "id": "v1|267718215361|0",
+   "title": "Intel HNS2600TP S2600TP Compute Module Node 2x Eight-Core E5-2630v3 64GB Memory",
+   "url": "https://www.ebay.co.uk/itm/267718215361",
+   "image": "https://i.ebayimg.com/images/g/MEYAAeSwCOdqSknJ/s-l225.jpg",
+   "category": "server",
+   "condition": "Opened – never used",
+   "location": "TW13***",
+   "listedAt": "2026-07-05T12:11:12.000Z",
+   "price": 145,
+   "shipping": 0,
+   "totalCost": 145,
+   "ramGb": 64,
+   "ramGeneration": "DDR4",
+   "ramForm": "RDIMM",
+   "ramConfidence": "stated",
+   "estRamValue": 131.07,
+   "estMargin": -13.93,
+   "warnings": [
+    "ram-type-assumed"
+   ],
+   "parts": [
+    {
+     "kind": "cpu",
+     "label": "2 x Xeon E5-2630 v3",
+     "count": 2,
+     "estValue": 14.26
+    }
+   ],
+   "estPartsValue": 14.26,
+   "estTotalValue": 145.33,
+   "estTotalMargin": 0.33,
+   "firstSeenAt": "2026-12-30T11:59:21.393Z",
+   "lastSeenAt": "2026-12-30T11:59:21.393Z"
   }
  ]
 }
